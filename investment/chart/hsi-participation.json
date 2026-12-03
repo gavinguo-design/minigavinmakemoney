@@ -3,134 +3,134 @@
   "status": "available",
   "mode": "close_final",
   "index_id": "HSI",
-  "as_of": "2026-12-02",
-  "baseline_date": "2026-12-02",
-  "updated_at": "2026-12-03T01:00:00+08:00",
+  "as_of": "2026-12-03",
+  "baseline_date": "2026-12-03",
+  "updated_at": "2026-12-04T01:00:00+08:00",
   "source": {
     "name": "Hang Seng Indexes Constituent Daily Performance",
     "kind": "official_daily_constituent_report",
-    "url": "https://www.hsi.com.hk/api/wsit-hsi-ddoc-ea-public-website-proxy/v1/content/gcs/download?resource=/public-website/webapp/contents/en/indexes/report/hsi/con_2Dec26.pdf",
+    "url": "https://www.hsi.com.hk/api/wsit-hsi-ddoc-ea-public-website-proxy/v1/content/gcs/download?resource=/public-website/webapp/contents/en/indexes/report/hsi/con_3Dec26.pdf",
     "file": "hsi-constituents.pdf",
-    "sha256": "89c9043147ba08ad966f68de14283b8cf893b5b551836464f8d0e55ab67e6641"
+    "sha256": "058f15f36dd2d3f0581c043ea19af9f65be964c3d611fec215954b66e915be63"
   },
   "data_quality": {
     "constituent_count": 95,
     "quote_coverage": 1,
-    "weight_coverage": 0.9995,
-    "expected_weight_coverage": 0.9995,
+    "weight_coverage": 0.9994,
+    "expected_weight_coverage": 0.9994,
     "weight_rounding_tolerance": 0.0005,
     "reconciled": true,
-    "official_index_close": 22663.35,
-    "official_index_point_change": -137.54,
-    "constituent_point_sum": -137.54,
+    "official_index_close": 22536.62,
+    "official_index_point_change": -126.73,
+    "constituent_point_sum": -126.73,
     "reconciliation_difference": 0.0,
     "note": "官方报告权重按两位小数发布，合计误差与成分贡献舍入差均在声明容差内。"
   },
   "metrics": {
     "advances": 33,
-    "declines": 61,
-    "unchanged": 1,
+    "declines": 56,
+    "unchanged": 6,
     "equal_name_breadth": 0.34736842,
-    "weighted_breadth": 0.30765383,
-    "declining_weight_share": 0.68834417,
-    "net_point_contribution": -137.54,
-    "gross_absolute_point_contribution": 246.98,
-    "contribution_direction": -0.5568872,
-    "top_five_absolute_contribution_share": 0.37197344,
-    "concentration_hhi": 0.04052442
+    "weighted_breadth": 0.35691415,
+    "declining_weight_share": 0.61797078,
+    "net_point_contribution": -126.73,
+    "gross_absolute_point_contribution": 284.11,
+    "contribution_direction": -0.44605962,
+    "top_five_absolute_contribution_share": 0.46594629,
+    "concentration_hhi": 0.07285926
   },
   "top_positive_contributors": [
+    {
+      "security_id": "1299.HK",
+      "name": "AIA 友邦保險",
+      "industry": "50 Financials 金融業",
+      "close": 75.55,
+      "return_pct": 2.3,
+      "official_point_contribution": 26.21,
+      "weight": 0.0517
+    },
     {
       "security_id": "0005.HK",
       "name": "HSBC HOLDINGS 滙豐控股",
       "industry": "50 Financials 金融業",
-      "close": 130.8,
-      "return_pct": 0.69,
-      "official_point_contribution": 11.36,
-      "weight": 0.0728
+      "close": 132.2,
+      "return_pct": 1.07,
+      "official_point_contribution": 17.67,
+      "weight": 0.074
     },
     {
-      "security_id": "2269.HK",
-      "name": "WUXI BIO 藥明生物",
+      "security_id": "6160.HK",
+      "name": "BEONE ME DICINES 百濟神州",
       "industry": "28 Healthcare 醫療保健業",
-      "close": 46.3,
-      "return_pct": 2.48,
-      "official_point_contribution": 6.57,
-      "weight": 0.012
+      "close": 263.0,
+      "return_pct": 1.47,
+      "official_point_contribution": 6.86,
+      "weight": 0.0211
     },
     {
-      "security_id": "0981.HK",
-      "name": "SMIC 中芯國際",
-      "industry": "70 Informati on Technolo gy 資訊科技業",
-      "close": 54.1,
-      "return_pct": 1.5,
-      "official_point_contribution": 5.38,
-      "weight": 0.016
+      "security_id": "0857.HK",
+      "name": "PETROCHI NA 中國石油 股份",
+      "industry": "00 Energy 能源業",
+      "close": 9.71,
+      "return_pct": 1.04,
+      "official_point_contribution": 3.14,
+      "weight": 0.0135
     },
     {
-      "security_id": "1177.HK",
-      "name": "SBP GROUP 中國生物製 藥",
+      "security_id": "2359.HK",
+      "name": "WUXI APPTEC 藥明康德",
       "industry": "28 Healthcare 醫療保健業",
-      "close": 6.125,
-      "return_pct": 3.55,
-      "official_point_contribution": 3.22,
-      "weight": 0.0041
-    },
-    {
-      "security_id": "0669.HK",
-      "name": "TECHTRON IC IND 創科實業",
-      "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 146.3,
-      "return_pct": 0.97,
-      "official_point_contribution": 3.05,
-      "weight": 0.0141
+      "close": 196.8,
+      "return_pct": 1.81,
+      "official_point_contribution": 2.82,
+      "weight": 0.007
     }
   ],
   "top_negative_contributors": [
     {
+      "security_id": "0939.HK",
+      "name": "CCB 建設銀行",
+      "industry": "50 Financials 金融業",
+      "close": 9.915,
+      "return_pct": -4.11,
+      "official_point_contribution": -60.9,
+      "weight": 0.063
+    },
+    {
       "security_id": "0700.HK",
       "name": "TENCENT 騰訊控股",
       "industry": "70 Informati on Technolo gy 資訊科技業",
-      "close": 345.0,
-      "return_pct": -1.43,
-      "official_point_contribution": -22.96,
-      "weight": 0.0699
-    },
-    {
-      "security_id": "1211.HK",
-      "name": "BYD COMPANY 比亞迪股份",
-      "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 55.75,
-      "return_pct": -6.93,
-      "official_point_contribution": -22.78,
-      "weight": 0.0135
+      "close": 341.8,
+      "return_pct": -0.93,
+      "official_point_contribution": -14.69,
+      "weight": 0.0696
     },
     {
       "security_id": "1810.HK",
       "name": "XIAOMI - W 小米集團 - W",
       "industry": "70 Informati on Technolo gy 資訊科技業",
-      "close": 24.92,
-      "return_pct": -2.88,
-      "official_point_contribution": -19.9,
-      "weight": 0.0296
+      "close": 24.44,
+      "return_pct": -1.93,
+      "official_point_contribution": -12.91,
+      "weight": 0.0292
+    },
+    {
+      "security_id": "3690.HK",
+      "name": "MEITUAN - W 美團 - W",
+      "industry": "23 Consumer D iscretionary 非必需性消 費",
+      "close": 64.95,
+      "return_pct": -2.33,
+      "official_point_contribution": -12.83,
+      "weight": 0.0239
     },
     {
       "security_id": "3988.HK",
       "name": "BANK OF CHINA 中國銀行",
       "industry": "50 Financials 金融業",
-      "close": 5.945,
-      "return_pct": -2.22,
-      "official_point_contribution": -14.3,
-      "weight": 0.0278
-    },
-    {
-      "security_id": "9988.HK",
-      "name": "BABA - W 阿里巴巴 - W",
-      "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 86.7,
-      "return_pct": -0.74,
-      "official_point_contribution": -11.93,
-      "weight": 0.0702
+      "close": 5.845,
+      "return_pct": -1.68,
+      "official_point_contribution": -10.59,
+      "weight": 0.0275
     }
   ],
   "constituents": [
@@ -138,296 +138,296 @@
       "security_id": "0001.HK",
       "name": "CKH HOLDINGS 長和",
       "industry": "80 Conglom erates 綜合企業",
-      "close": 67.1,
-      "return_pct": -0.07,
-      "official_point_contribution": -0.2,
+      "close": 66.4,
+      "return_pct": -1.04,
+      "official_point_contribution": -2.8,
       "weight": 0.0118
     },
     {
       "security_id": "0002.HK",
       "name": "CLP HOLDINGS 中電控股",
       "industry": "40 Utilities 公用事業",
-      "close": 77.95,
-      "return_pct": -0.89,
-      "official_point_contribution": -1.71,
-      "weight": 0.0084
+      "close": 78.4,
+      "return_pct": 0.58,
+      "official_point_contribution": 1.1,
+      "weight": 0.0085
     },
     {
       "security_id": "0003.HK",
       "name": "HK & CHINA GAS 香港中華煤 氣",
       "industry": "40 Utilities 公用事業",
       "close": 7.295,
-      "return_pct": 0.07,
-      "official_point_contribution": 0.08,
+      "return_pct": 0.0,
+      "official_point_contribution": 0.0,
       "weight": 0.0054
     },
     {
       "security_id": "0005.HK",
       "name": "HSBC HOLDINGS 滙豐控股",
       "industry": "50 Financials 金融業",
-      "close": 130.8,
-      "return_pct": 0.69,
-      "official_point_contribution": 11.36,
-      "weight": 0.0728
+      "close": 132.2,
+      "return_pct": 1.07,
+      "official_point_contribution": 17.67,
+      "weight": 0.074
     },
     {
       "security_id": "0006.HK",
       "name": "POWER ASSETS 電能實業",
       "industry": "40 Utilities 公用事業",
-      "close": 66.65,
-      "return_pct": 0.83,
-      "official_point_contribution": 1.14,
+      "close": 67.05,
+      "return_pct": 0.6,
+      "official_point_contribution": 0.83,
       "weight": 0.0061
     },
     {
       "security_id": "0012.HK",
       "name": "HENDERSO N LAND 恒基地產",
       "industry": "60 Properties and Constru ction 地產建築業",
-      "close": 29.1,
-      "return_pct": 0.34,
-      "official_point_contribution": 0.22,
+      "close": 29.4,
+      "return_pct": 1.03,
+      "official_point_contribution": 0.65,
       "weight": 0.0028
     },
     {
       "security_id": "0016.HK",
       "name": "SHK PPT 新鴻基地產",
       "industry": "60 Properties and Constru ction 地產建築業",
-      "close": 110.4,
-      "return_pct": -0.09,
-      "official_point_contribution": -0.22,
+      "close": 109.4,
+      "return_pct": -0.91,
+      "official_point_contribution": -2.16,
       "weight": 0.0105
     },
     {
       "security_id": "0027.HK",
       "name": "GALAXY ENT 銀河娛樂",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 32.74,
-      "return_pct": -1.62,
-      "official_point_contribution": -1.59,
+      "close": 32.16,
+      "return_pct": -1.77,
+      "official_point_contribution": -1.7,
       "weight": 0.0042
     },
     {
       "security_id": "0066.HK",
       "name": "MTR CORP ORATION 港鐵公司",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 31.9,
-      "return_pct": 0.06,
-      "official_point_contribution": 0.06,
+      "close": 31.42,
+      "return_pct": -1.5,
+      "official_point_contribution": -1.34,
       "weight": 0.0039
     },
     {
       "security_id": "0101.HK",
       "name": "HANG LUNG PPT 恒隆地產",
       "industry": "60 Properties and Constru ction 地產建築業",
-      "close": 6.09,
-      "return_pct": -0.25,
-      "official_point_contribution": -0.04,
+      "close": 6.05,
+      "return_pct": -0.66,
+      "official_point_contribution": -0.11,
       "weight": 0.0007
     },
     {
       "security_id": "0175.HK",
       "name": "GEELY AUTO 吉利汽車",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 12.31,
-      "return_pct": -5.09,
-      "official_point_contribution": -6.36,
+      "close": 12.19,
+      "return_pct": -0.97,
+      "official_point_contribution": -1.16,
       "weight": 0.0052
     },
     {
       "security_id": "0241.HK",
       "name": "ALI HEALTH 阿里健康",
       "industry": "28 Healthcare 醫療保健業",
-      "close": 2.66,
-      "return_pct": 0.19,
-      "official_point_contribution": 0.05,
+      "close": 2.63,
+      "return_pct": -1.13,
+      "official_point_contribution": -0.29,
       "weight": 0.0011
     },
     {
       "security_id": "0267.HK",
       "name": "CITIC 中信股份",
       "industry": "80 Conglom erates 綜合企業",
-      "close": 12.35,
-      "return_pct": -0.16,
-      "official_point_contribution": -0.17,
-      "weight": 0.0047
+      "close": 12.36,
+      "return_pct": 0.08,
+      "official_point_contribution": 0.09,
+      "weight": 0.0048
     },
     {
       "security_id": "0285.HK",
       "name": "BYD ELECT RONIC 比亞迪電子",
       "industry": "70 Informati on Technolo gy 資訊科技業",
-      "close": 18.02,
-      "return_pct": -3.84,
-      "official_point_contribution": -0.85,
+      "close": 17.82,
+      "return_pct": -1.11,
+      "official_point_contribution": -0.24,
       "weight": 0.0009
     },
     {
       "security_id": "0288.HK",
       "name": "WH GROUP 萬洲國際",
       "industry": "25 Consumer Staples 必需性消費",
-      "close": 6.805,
-      "return_pct": 1.42,
-      "official_point_contribution": 1.18,
+      "close": 6.795,
+      "return_pct": -0.15,
+      "official_point_contribution": -0.12,
       "weight": 0.0037
     },
     {
       "security_id": "0291.HK",
       "name": "CHINA RES BEER 華潤啤酒",
       "industry": "25 Consumer Staples 必需性消費",
-      "close": 20.76,
-      "return_pct": -0.76,
-      "official_point_contribution": -0.39,
+      "close": 20.72,
+      "return_pct": -0.19,
+      "official_point_contribution": -0.1,
       "weight": 0.0022
     },
     {
       "security_id": "0300.HK",
       "name": "MIDEA GROUP 美的集團",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 99.3,
-      "return_pct": -0.45,
-      "official_point_contribution": -0.41,
+      "close": 98.75,
+      "return_pct": -0.55,
+      "official_point_contribution": -0.51,
       "weight": 0.004
     },
     {
       "security_id": "0316.HK",
       "name": "OOIL 東方海 外國際",
       "industry": "10 Industrials 工業",
-      "close": 156.6,
-      "return_pct": 1.03,
-      "official_point_contribution": 0.31,
+      "close": 156.5,
+      "return_pct": -0.06,
+      "official_point_contribution": -0.02,
       "weight": 0.0014
     },
     {
       "security_id": "0322.HK",
       "name": "TINGYI 康師傅控股",
       "industry": "25 Consumer Staples 必需性消費",
-      "close": 13.43,
-      "return_pct": 0.45,
-      "official_point_contribution": 0.18,
+      "close": 13.38,
+      "return_pct": -0.37,
+      "official_point_contribution": -0.15,
       "weight": 0.0017
     },
     {
       "security_id": "0386.HK",
       "name": "SINOPEC CORP 中國石 油化工股份",
       "industry": "00 Energy 能源業",
-      "close": 4.45,
-      "return_pct": 0.91,
-      "official_point_contribution": 1.35,
-      "weight": 0.0066
+      "close": 4.455,
+      "return_pct": 0.11,
+      "official_point_contribution": 0.17,
+      "weight": 0.0067
     },
     {
       "security_id": "0388.HK",
       "name": "HKEX 香港交易所",
       "industry": "50 Financials 金融業",
-      "close": 369.2,
-      "return_pct": -0.22,
-      "official_point_contribution": -1.44,
-      "weight": 0.0292
+      "close": 364.4,
+      "return_pct": -1.3,
+      "official_point_contribution": -8.61,
+      "weight": 0.029
     },
     {
       "security_id": "0669.HK",
       "name": "TECHTRON IC IND 創科實業",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 146.3,
-      "return_pct": 0.97,
-      "official_point_contribution": 3.05,
-      "weight": 0.0141
+      "close": 147.3,
+      "return_pct": 0.68,
+      "official_point_contribution": 2.18,
+      "weight": 0.0142
     },
     {
       "security_id": "0688.HK",
       "name": "CHINA OVERSEAS 中國海外發 展",
       "industry": "60 Properties and Constru ction 地產建築業",
-      "close": 11.23,
-      "return_pct": -1.58,
-      "official_point_contribution": -1.03,
+      "close": 11.03,
+      "return_pct": -1.78,
+      "official_point_contribution": -1.14,
       "weight": 0.0028
     },
     {
       "security_id": "0700.HK",
       "name": "TENCENT 騰訊控股",
       "industry": "70 Informati on Technolo gy 資訊科技業",
-      "close": 345.0,
-      "return_pct": -1.43,
-      "official_point_contribution": -22.96,
-      "weight": 0.0699
+      "close": 341.8,
+      "return_pct": -0.93,
+      "official_point_contribution": -14.69,
+      "weight": 0.0696
     },
     {
       "security_id": "0728.HK",
       "name": "CHINA TELECOM 中國電信",
       "industry": "35 Telecom munication s 電訊業",
       "close": 4.37,
-      "return_pct": -0.57,
-      "official_point_contribution": -0.49,
+      "return_pct": 0.0,
+      "official_point_contribution": 0.0,
       "weight": 0.0038
     },
     {
       "security_id": "0762.HK",
       "name": "CHINA UNICOM 中國聯通",
       "industry": "35 Telecom munication s 電訊業",
-      "close": 5.375,
-      "return_pct": -0.83,
-      "official_point_contribution": -0.41,
-      "weight": 0.0022
+      "close": 5.29,
+      "return_pct": -1.58,
+      "official_point_contribution": -0.78,
+      "weight": 0.0021
     },
     {
       "security_id": "0823.HK",
       "name": "LINK REIT 領展房產基 金",
       "industry": "60 Properties and Constru ction 地產建築業",
-      "close": 40.5,
-      "return_pct": -0.54,
-      "official_point_contribution": -0.85,
+      "close": 39.96,
+      "return_pct": -1.33,
+      "official_point_contribution": -2.09,
       "weight": 0.0069
     },
     {
       "security_id": "0836.HK",
       "name": "CHINA RES POWER 華潤電力",
       "industry": "40 Utilities 公用事業",
-      "close": 20.18,
-      "return_pct": 0.2,
-      "official_point_contribution": 0.12,
+      "close": 19.94,
+      "return_pct": -1.19,
+      "official_point_contribution": -0.74,
       "weight": 0.0027
     },
     {
       "security_id": "0857.HK",
       "name": "PETROCHI NA 中國石油 股份",
       "industry": "00 Energy 能源業",
-      "close": 9.61,
-      "return_pct": -0.05,
-      "official_point_contribution": -0.16,
-      "weight": 0.0133
+      "close": 9.71,
+      "return_pct": 1.04,
+      "official_point_contribution": 3.14,
+      "weight": 0.0135
     },
     {
       "security_id": "0868.HK",
       "name": "XINYI GLASS 信義玻璃",
       "industry": "10 Industrials 工業",
-      "close": 7.565,
-      "return_pct": -1.18,
-      "official_point_contribution": -0.3,
+      "close": 7.47,
+      "return_pct": -1.26,
+      "official_point_contribution": -0.31,
       "weight": 0.0011
     },
     {
       "security_id": "0883.HK",
       "name": "CNOOC 中國 海洋石油",
       "industry": "00 Energy 能源業",
-      "close": 21.32,
-      "return_pct": -0.56,
-      "official_point_contribution": -2.79,
-      "weight": 0.0219
+      "close": 21.36,
+      "return_pct": 0.19,
+      "official_point_contribution": 0.93,
+      "weight": 0.022
     },
     {
       "security_id": "0939.HK",
       "name": "CCB 建設銀行",
       "industry": "50 Financials 金融業",
-      "close": 10.34,
-      "return_pct": 0.1,
-      "official_point_contribution": 1.43,
-      "weight": 0.0654
+      "close": 9.915,
+      "return_pct": -4.11,
+      "official_point_contribution": -60.9,
+      "weight": 0.063
     },
     {
       "security_id": "0941.HK",
       "name": "CHINA MOBILE 中國移動",
       "industry": "35 Telecom munication s 電訊業",
-      "close": 77.95,
-      "return_pct": -0.7,
+      "close": 77.4,
+      "return_pct": -0.71,
       "official_point_contribution": -5.11,
       "weight": 0.0319
     },
@@ -435,90 +435,90 @@
       "security_id": "0960.HK",
       "name": "LONGFOR GROUP 龍湖集團",
       "industry": "60 Properties and Constru ction 地產建築業",
-      "close": 3.81,
-      "return_pct": 0.13,
-      "official_point_contribution": 0.02,
+      "close": 3.805,
+      "return_pct": -0.13,
+      "official_point_contribution": -0.02,
       "weight": 0.0006
     },
     {
       "security_id": "0968.HK",
       "name": "XINYI SOLAR 信義光能",
       "industry": "10 Industrials 工業",
-      "close": 1.66,
-      "return_pct": -3.49,
-      "official_point_contribution": -0.41,
+      "close": 1.665,
+      "return_pct": 0.3,
+      "official_point_contribution": 0.03,
       "weight": 0.0005
     },
     {
       "security_id": "0981.HK",
       "name": "SMIC 中芯國際",
       "industry": "70 Informati on Technolo gy 資訊科技業",
-      "close": 54.1,
-      "return_pct": 1.5,
-      "official_point_contribution": 5.38,
-      "weight": 0.016
+      "close": 53.25,
+      "return_pct": -1.57,
+      "official_point_contribution": -5.71,
+      "weight": 0.0159
     },
     {
       "security_id": "0992.HK",
       "name": "LENOVO GROUP 聯想集團",
       "industry": "70 Informati on Technolo gy 資訊科技業",
-      "close": 18.81,
-      "return_pct": 0.64,
-      "official_point_contribution": 1.33,
-      "weight": 0.0092
+      "close": 19.03,
+      "return_pct": 1.17,
+      "official_point_contribution": 2.44,
+      "weight": 0.0094
     },
     {
       "security_id": "1024.HK",
       "name": "KUAISHOU - W 快手 - W",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 20.72,
-      "return_pct": 0.88,
-      "official_point_contribution": 0.81,
-      "weight": 0.0041
+      "close": 20.94,
+      "return_pct": 1.06,
+      "official_point_contribution": 0.99,
+      "weight": 0.0042
     },
     {
       "security_id": "1038.HK",
       "name": "CKI HOLDINGS 長江基建集 團",
       "industry": "40 Utilities 公用事業",
-      "close": 72.95,
-      "return_pct": 1.18,
-      "official_point_contribution": 0.8,
+      "close": 73.0,
+      "return_pct": 0.07,
+      "official_point_contribution": 0.05,
       "weight": 0.003
     },
     {
       "security_id": "1044.HK",
       "name": "HENGAN INT'L 恒安國際",
       "industry": "25 Consumer Staples 必需性消費",
-      "close": 21.34,
-      "return_pct": 0.28,
-      "official_point_contribution": 0.06,
+      "close": 21.58,
+      "return_pct": 1.12,
+      "official_point_contribution": 0.23,
       "weight": 0.0009
     },
     {
       "security_id": "1088.HK",
       "name": "CHINA SHENHUA 中國神華",
       "industry": "00 Energy 能源業",
-      "close": 39.0,
-      "return_pct": -2.21,
-      "official_point_contribution": -4.21,
-      "weight": 0.0082
+      "close": 39.36,
+      "return_pct": 0.92,
+      "official_point_contribution": 1.72,
+      "weight": 0.0083
     },
     {
       "security_id": "1093.HK",
       "name": "CSPC PHARMA 石藥集團",
       "industry": "28 Healthcare 醫療保健業",
-      "close": 8.55,
-      "return_pct": 1.36,
-      "official_point_contribution": 1.38,
-      "weight": 0.0045
+      "close": 8.62,
+      "return_pct": 0.82,
+      "official_point_contribution": 0.84,
+      "weight": 0.0046
     },
     {
       "security_id": "1099.HK",
       "name": "SINOPHAR M 國藥控股",
       "industry": "28 Healthcare 醫療保健業",
-      "close": 17.42,
-      "return_pct": 2.17,
-      "official_point_contribution": 0.74,
+      "close": 17.35,
+      "return_pct": -0.4,
+      "official_point_contribution": -0.14,
       "weight": 0.0015
     },
     {
@@ -526,134 +526,134 @@
       "name": "CHINA RES LAND 華潤置地",
       "industry": "60 Properties and Constru ction 地產建築業",
       "close": 28.86,
-      "return_pct": -2.3,
-      "official_point_contribution": -3.25,
+      "return_pct": 0.0,
+      "official_point_contribution": 0.0,
       "weight": 0.0061
     },
     {
       "security_id": "1113.HK",
       "name": "CK ASSET 長實集團",
       "industry": "60 Properties and Constru ction 地產建築業",
-      "close": 50.4,
-      "return_pct": 0.3,
-      "official_point_contribution": 0.43,
-      "weight": 0.0064
+      "close": 49.52,
+      "return_pct": -1.75,
+      "official_point_contribution": -2.52,
+      "weight": 0.0063
     },
     {
       "security_id": "1177.HK",
       "name": "SBP GROUP 中國生物製 藥",
       "industry": "28 Healthcare 醫療保健業",
-      "close": 6.125,
-      "return_pct": 3.55,
-      "official_point_contribution": 3.22,
-      "weight": 0.0041
+      "close": 6.16,
+      "return_pct": 0.57,
+      "official_point_contribution": 0.54,
+      "weight": 0.0042
     },
     {
       "security_id": "1209.HK",
       "name": "CHINA RES MIXC 華潤萬 象生活",
       "industry": "60 Properties and Constru ction 地產建築業",
       "close": 38.2,
-      "return_pct": -2.2,
-      "official_point_contribution": -0.88,
+      "return_pct": 0.0,
+      "official_point_contribution": 0.0,
       "weight": 0.0017
     },
     {
       "security_id": "1211.HK",
       "name": "BYD COMPANY 比亞迪股份",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 55.75,
-      "return_pct": -6.93,
-      "official_point_contribution": -22.78,
-      "weight": 0.0135
+      "close": 55.8,
+      "return_pct": 0.09,
+      "official_point_contribution": 0.27,
+      "weight": 0.0136
     },
     {
       "security_id": "1299.HK",
       "name": "AIA 友邦保險",
       "industry": "50 Financials 金融業",
-      "close": 73.85,
-      "return_pct": -0.54,
-      "official_point_contribution": -6.17,
-      "weight": 0.0502
+      "close": 75.55,
+      "return_pct": 2.3,
+      "official_point_contribution": 26.21,
+      "weight": 0.0517
     },
     {
       "security_id": "1347.HK",
       "name": "HUA HONG GRACE 華虹宏力",
       "industry": "70 Informati on Technolo gy 資訊科技業",
-      "close": 78.9,
-      "return_pct": 2.73,
-      "official_point_contribution": 2.5,
+      "close": 78.15,
+      "return_pct": -0.95,
+      "official_point_contribution": -0.89,
       "weight": 0.0041
     },
     {
       "security_id": "1378.HK",
       "name": "CHINAHO NGQIAO 中國宏橋",
       "industry": "05 Materials 原材料業",
-      "close": 17.16,
-      "return_pct": -0.87,
-      "official_point_contribution": -0.77,
+      "close": 17.17,
+      "return_pct": 0.06,
+      "official_point_contribution": 0.05,
       "weight": 0.0039
     },
     {
       "security_id": "1398.HK",
       "name": "ICBC 工商銀行",
       "industry": "50 Financials 金融業",
-      "close": 7.795,
-      "return_pct": -0.06,
-      "official_point_contribution": -0.61,
-      "weight": 0.0423
+      "close": 7.77,
+      "return_pct": -0.32,
+      "official_point_contribution": -3.07,
+      "weight": 0.0424
     },
     {
       "security_id": "1519.HK",
       "name": "J&T EXPRESS - W 極兔速遞 - W",
       "industry": "10 Industrials 工業",
-      "close": 8.945,
-      "return_pct": 0.0,
-      "official_point_contribution": 0.0,
+      "close": 8.915,
+      "return_pct": -0.34,
+      "official_point_contribution": -0.3,
       "weight": 0.004
     },
     {
       "security_id": "1801.HK",
       "name": "INNOVENT BIO 信達生物",
       "industry": "28 Healthcare 醫療保健業",
-      "close": 88.8,
-      "return_pct": -0.28,
-      "official_point_contribution": -0.62,
-      "weight": 0.0096
+      "close": 89.3,
+      "return_pct": 0.56,
+      "official_point_contribution": 1.23,
+      "weight": 0.0097
     },
     {
       "security_id": "1810.HK",
       "name": "XIAOMI - W 小米集團 - W",
       "industry": "70 Informati on Technolo gy 資訊科技業",
-      "close": 24.92,
-      "return_pct": -2.88,
-      "official_point_contribution": -19.9,
-      "weight": 0.0296
+      "close": 24.44,
+      "return_pct": -1.93,
+      "official_point_contribution": -12.91,
+      "weight": 0.0292
     },
     {
       "security_id": "1876.HK",
       "name": "BUD APAC 百威亞太",
       "industry": "25 Consumer Staples 必需性消費",
-      "close": 6.17,
-      "return_pct": -0.24,
-      "official_point_contribution": -0.04,
+      "close": 6.135,
+      "return_pct": -0.57,
+      "official_point_contribution": -0.1,
       "weight": 0.0008
     },
     {
       "security_id": "1928.HK",
       "name": "SANDS CHINA LTD 金沙中國有 限公司",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 10.18,
-      "return_pct": -2.58,
-      "official_point_contribution": -0.98,
+      "close": 9.99,
+      "return_pct": -1.87,
+      "official_point_contribution": -0.69,
       "weight": 0.0016
     },
     {
       "security_id": "1929.HK",
       "name": "CHOW TAI FOOK 周大福",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 11.12,
-      "return_pct": -1.85,
-      "official_point_contribution": -0.62,
+      "close": 10.99,
+      "return_pct": -1.17,
+      "official_point_contribution": -0.38,
       "weight": 0.0014
     },
     {
@@ -661,179 +661,179 @@
       "name": "WHARF REIC 九龍倉置業",
       "industry": "60 Properties and Constru ction 地產建築業",
       "close": 33.5,
-      "return_pct": -2.33,
-      "official_point_contribution": -1.99,
+      "return_pct": 0.0,
+      "official_point_contribution": 0.0,
       "weight": 0.0037
     },
     {
       "security_id": "2015.HK",
       "name": "LI AUTO - W 理想汽車 - W",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 46.32,
-      "return_pct": -1.82,
-      "official_point_contribution": -1.75,
-      "weight": 0.0042
+      "close": 44.88,
+      "return_pct": -3.11,
+      "official_point_contribution": -2.93,
+      "weight": 0.004
     },
     {
       "security_id": "2020.HK",
       "name": "ANTA SPORTS 安踏體育",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 82.15,
-      "return_pct": -1.5,
-      "official_point_contribution": -2.6,
-      "weight": 0.0076
+      "close": 80.45,
+      "return_pct": -2.07,
+      "official_point_contribution": -3.54,
+      "weight": 0.0074
     },
     {
       "security_id": "2057.HK",
       "name": "ZTO EXPRESS - W 中通快遞 - W",
       "industry": "10 Industrials 工業",
-      "close": 161.0,
-      "return_pct": 1.0,
-      "official_point_contribution": 0.92,
+      "close": 159.5,
+      "return_pct": -0.93,
+      "official_point_contribution": -0.86,
       "weight": 0.0041
     },
     {
       "security_id": "2269.HK",
       "name": "WUXI BIO 藥明生物",
       "industry": "28 Healthcare 醫療保健業",
-      "close": 46.3,
-      "return_pct": 2.48,
-      "official_point_contribution": 6.57,
-      "weight": 0.012
+      "close": 46.42,
+      "return_pct": 0.26,
+      "official_point_contribution": 0.7,
+      "weight": 0.0121
     },
     {
       "security_id": "2313.HK",
       "name": "SHENZHO U INTL 申洲國際",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 43.14,
-      "return_pct": -0.6,
-      "official_point_contribution": -0.32,
+      "close": 42.32,
+      "return_pct": -1.9,
+      "official_point_contribution": -1.01,
       "weight": 0.0023
     },
     {
       "security_id": "2318.HK",
       "name": "PING AN 中國平安",
       "industry": "50 Financials 金融業",
-      "close": 53.1,
-      "return_pct": -0.84,
-      "official_point_contribution": -4.49,
-      "weight": 0.0234
+      "close": 52.3,
+      "return_pct": -1.51,
+      "official_point_contribution": -7.99,
+      "weight": 0.0232
     },
     {
       "security_id": "2319.HK",
       "name": "MENGNIU DAIRY 蒙牛乳業",
       "industry": "25 Consumer Staples 必需性消費",
-      "close": 22.56,
-      "return_pct": 1.17,
-      "official_point_contribution": 1.2,
-      "weight": 0.0046
+      "close": 22.02,
+      "return_pct": -2.39,
+      "official_point_contribution": -2.5,
+      "weight": 0.0045
     },
     {
       "security_id": "2331.HK",
       "name": "LI NING 李寧",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 12.96,
-      "return_pct": 1.17,
-      "official_point_contribution": 0.52,
+      "close": 12.91,
+      "return_pct": -0.39,
+      "official_point_contribution": -0.17,
       "weight": 0.002
     },
     {
       "security_id": "2338.HK",
       "name": "WEICHAI POWER 濰柴動力",
       "industry": "10 Industrials 工業",
-      "close": 22.42,
-      "return_pct": 0.81,
-      "official_point_contribution": 0.52,
-      "weight": 0.0029
+      "close": 21.9,
+      "return_pct": -2.32,
+      "official_point_contribution": -1.51,
+      "weight": 0.0028
     },
     {
       "security_id": "2359.HK",
       "name": "WUXI APPTEC 藥明康德",
       "industry": "28 Healthcare 醫療保健業",
-      "close": 193.3,
-      "return_pct": -0.51,
-      "official_point_contribution": -0.81,
-      "weight": 0.0069
+      "close": 196.8,
+      "return_pct": 1.81,
+      "official_point_contribution": 2.82,
+      "weight": 0.007
     },
     {
       "security_id": "2382.HK",
       "name": "SUNNY OPTICAL 舜 宇光學科技",
       "industry": "70 Informati on Technolo gy 資訊科技業",
-      "close": 65.7,
-      "return_pct": -3.1,
-      "official_point_contribution": -2.19,
-      "weight": 0.003
+      "close": 66.05,
+      "return_pct": 0.53,
+      "official_point_contribution": 0.37,
+      "weight": 0.0031
     },
     {
       "security_id": "2388.HK",
       "name": "BOC HONG KONG 中銀香港",
       "industry": "50 Financials 金融業",
-      "close": 46.58,
+      "close": 46.52,
       "return_pct": -0.13,
       "official_point_contribution": -0.33,
-      "weight": 0.0113
+      "weight": 0.0114
     },
     {
       "security_id": "2600.HK",
       "name": "CHALCO 中國鋁業",
       "industry": "05 Materials 原材料業",
-      "close": 6.24,
-      "return_pct": -1.73,
-      "official_point_contribution": -0.61,
-      "weight": 0.0015
+      "close": 6.26,
+      "return_pct": 0.32,
+      "official_point_contribution": 0.11,
+      "weight": 0.0016
     },
     {
       "security_id": "2618.HK",
       "name": "JD LOGISTICS 京東物流",
       "industry": "10 Industrials 工業",
-      "close": 8.675,
-      "return_pct": -1.59,
-      "official_point_contribution": -0.56,
+      "close": 8.695,
+      "return_pct": 0.23,
+      "official_point_contribution": 0.08,
       "weight": 0.0015
     },
     {
       "security_id": "2628.HK",
       "name": "CHINA LIFE 中國人壽",
       "industry": "50 Financials 金融業",
-      "close": 23.46,
-      "return_pct": -3.54,
-      "official_point_contribution": -9.53,
-      "weight": 0.0115
+      "close": 23.1,
+      "return_pct": -1.53,
+      "official_point_contribution": -3.99,
+      "weight": 0.0114
     },
     {
       "security_id": "2688.HK",
       "name": "ENN ENERGY 新奧能源",
       "industry": "40 Utilities 公用事業",
-      "close": 49.96,
-      "return_pct": 1.3,
-      "official_point_contribution": 0.76,
+      "close": 49.44,
+      "return_pct": -1.04,
+      "official_point_contribution": -0.61,
       "weight": 0.0026
     },
     {
       "security_id": "2899.HK",
       "name": "ZIJIN MINING 紫金礦業",
       "industry": "05 Materials 原材料業",
-      "close": 25.02,
-      "return_pct": -2.04,
-      "official_point_contribution": -4.64,
-      "weight": 0.0099
+      "close": 25.32,
+      "return_pct": 1.2,
+      "official_point_contribution": 2.68,
+      "weight": 0.01
     },
     {
       "security_id": "3690.HK",
       "name": "MEITUAN - W 美團 - W",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 66.5,
-      "return_pct": 0.53,
-      "official_point_contribution": 2.9,
-      "weight": 0.0243
+      "close": 64.95,
+      "return_pct": -2.33,
+      "official_point_contribution": -12.83,
+      "weight": 0.0239
     },
     {
       "security_id": "3692.HK",
       "name": "HANSOH PHARMA 翰森製藥",
       "industry": "28 Healthcare 醫療保健業",
-      "close": 34.62,
-      "return_pct": -0.17,
-      "official_point_contribution": -0.14,
+      "close": 35.02,
+      "return_pct": 1.16,
+      "official_point_contribution": 0.9,
       "weight": 0.0035
     },
     {
@@ -841,153 +841,153 @@
       "name": "CATL 寧德時代",
       "industry": "10 Industrials 工業",
       "close": 323.2,
-      "return_pct": -1.76,
-      "official_point_contribution": -1.79,
+      "return_pct": 0.0,
+      "official_point_contribution": 0.0,
       "weight": 0.0044
     },
     {
       "security_id": "3968.HK",
       "name": "CM BANK 招商銀行",
       "industry": "50 Financials 金融業",
-      "close": 52.2,
-      "return_pct": -0.48,
-      "official_point_contribution": -1.45,
-      "weight": 0.0134
+      "close": 51.55,
+      "return_pct": -1.25,
+      "official_point_contribution": -3.78,
+      "weight": 0.0133
     },
     {
       "security_id": "3988.HK",
       "name": "BANK OF CHINA 中國銀行",
       "industry": "50 Financials 金融業",
-      "close": 5.945,
-      "return_pct": -2.22,
-      "official_point_contribution": -14.3,
-      "weight": 0.0278
+      "close": 5.845,
+      "return_pct": -1.68,
+      "official_point_contribution": -10.59,
+      "weight": 0.0275
     },
     {
       "security_id": "3993.HK",
       "name": "CMOC 洛陽鉬業",
       "industry": "05 Materials 原材料業",
-      "close": 11.12,
-      "return_pct": -1.33,
-      "official_point_contribution": -0.84,
+      "close": 11.13,
+      "return_pct": 0.09,
+      "official_point_contribution": 0.06,
       "weight": 0.0027
     },
     {
       "security_id": "6160.HK",
       "name": "BEONE ME DICINES 百濟神州",
       "industry": "28 Healthcare 醫療保健業",
-      "close": 259.2,
-      "return_pct": -0.84,
-      "official_point_contribution": -3.97,
-      "weight": 0.0207
+      "close": 263.0,
+      "return_pct": 1.47,
+      "official_point_contribution": 6.86,
+      "weight": 0.0211
     },
     {
       "security_id": "6181.HK",
       "name": "LAOPU GOLD 老鋪黃金",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 255.6,
-      "return_pct": -1.01,
-      "official_point_contribution": -0.25,
+      "close": 263.0,
+      "return_pct": 2.9,
+      "official_point_contribution": 0.71,
       "weight": 0.0011
     },
     {
       "security_id": "6618.HK",
       "name": "JD HEALTH 京東健康",
       "industry": "28 Healthcare 醫療保健業",
-      "close": 34.76,
-      "return_pct": -0.8,
-      "official_point_contribution": -0.47,
+      "close": 34.7,
+      "return_pct": -0.17,
+      "official_point_contribution": -0.1,
       "weight": 0.0026
     },
     {
       "security_id": "6690.HK",
       "name": "HAIER SMA RTHOME 海爾智家",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 21.4,
-      "return_pct": -0.47,
-      "official_point_contribution": -0.36,
+      "close": 21.36,
+      "return_pct": -0.19,
+      "official_point_contribution": -0.14,
       "weight": 0.0034
     },
     {
       "security_id": "6862.HK",
       "name": "HAIDILAO 海底撈",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 9.705,
-      "return_pct": -0.97,
-      "official_point_contribution": -0.28,
+      "close": 9.53,
+      "return_pct": -1.8,
+      "official_point_contribution": -0.51,
       "weight": 0.0012
     },
     {
       "security_id": "9618.HK",
       "name": "JD - SW 京東集團 - SW",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 100.6,
-      "return_pct": -1.85,
-      "official_point_contribution": -4.39,
-      "weight": 0.0103
+      "close": 98.95,
+      "return_pct": -1.64,
+      "official_point_contribution": -3.81,
+      "weight": 0.0101
     },
     {
       "security_id": "9633.HK",
       "name": "NONGFU SPRING 農夫山泉",
       "industry": "25 Consumer Staples 必需性消費",
-      "close": 47.04,
-      "return_pct": 1.2,
-      "official_point_contribution": 1.68,
+      "close": 46.62,
+      "return_pct": -0.89,
+      "official_point_contribution": -1.26,
       "weight": 0.0062
     },
     {
       "security_id": "9888.HK",
       "name": "BIDU - W 百度集團 - W",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 65.05,
-      "return_pct": 1.64,
-      "official_point_contribution": 2.45,
+      "close": 64.25,
+      "return_pct": -1.23,
+      "official_point_contribution": -1.87,
       "weight": 0.0067
     },
     {
       "security_id": "9901.HK",
       "name": "NEW ORIENTAL - S 新東方 - S",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 39.94,
-      "return_pct": -1.72,
-      "official_point_contribution": -0.89,
-      "weight": 0.0023
+      "close": 39.2,
+      "return_pct": -1.85,
+      "official_point_contribution": -0.95,
+      "weight": 0.0022
     },
     {
       "security_id": "9961.HK",
       "name": "TRIP.COM - S 攜程集團 - S",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 319.6,
-      "return_pct": -0.93,
-      "official_point_contribution": -1.56,
-      "weight": 0.0073
+      "close": 321.0,
+      "return_pct": 0.44,
+      "official_point_contribution": 0.73,
+      "weight": 0.0074
     },
     {
       "security_id": "9988.HK",
       "name": "BABA - W 阿里巴巴 - W",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 86.7,
-      "return_pct": -0.74,
-      "official_point_contribution": -11.93,
+      "close": 86.2,
+      "return_pct": -0.58,
+      "official_point_contribution": -9.18,
       "weight": 0.0702
     },
     {
       "security_id": "9992.HK",
       "name": "POP MART 泡泡瑪特",
       "industry": "23 Consumer D iscretionary 非必需性消 費",
-      "close": 135.2,
-      "return_pct": -2.31,
-      "official_point_contribution": -3.49,
-      "weight": 0.0065
+      "close": 132.3,
+      "return_pct": -2.14,
+      "official_point_contribution": -3.16,
+      "weight": 0.0064
     },
     {
       "security_id": "9999.HK",
       "name": "NTES 網易",
       "industry": "70 Informati on Technolo gy 資訊科技業",
-      "close": 162.8,
-      "return_pct": -1.75,
-      "official_point_contribution": -7.61,
-      "weight": 0.0188
+      "close": 163.3,
+      "return_pct": 0.31,
+      "official_point_contribution": 1.31,
+      "weight": 0.019
     }
   ]
 }

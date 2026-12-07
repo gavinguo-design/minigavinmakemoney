@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "policy": "forward-scorecard-v1",
-  "generated_at": "2026-12-07T08:00:30.162Z",
-  "through_session": "2026-12-04",
-  "market_data_updated_at": "2026-12-07T16:00:18+08:00",
+  "generated_at": "2026-12-07T08:30:51.275Z",
+  "through_session": "2026-12-07",
+  "market_data_updated_at": "2026-12-07T16:30:30+08:00",
   "notes": {
     "outcome": "仅核算发布当日收盘落点：A 上边界及以上，B 区间内，C 下边界以下；不代表当日涨跌方向或逐日曲线。",
     "baselines": "同一批样本；固定 B 和前收盘所在区均为 100% 单类基准，均分基准为各 1/3。并列最高按 1/并列数计命中分。",
@@ -12,8 +12,8 @@
   },
   "coverage": {
     "start": "2026-10-12",
-    "expected": 39,
-    "scored": 29,
+    "expected": 40,
+    "scored": 30,
     "missing_forecasts": [
       "2026-10-16",
       "2026-10-26",
@@ -28,31 +28,36 @@
     ],
     "excluded": [],
     "missing_market_data": [],
-    "review_issues": []
+    "review_issues": [
+      {
+        "date": "2026-12-07",
+        "status": "missing"
+      }
+    ]
   },
   "summary": {
     "model": {
-      "n": 29,
-      "hit_credit": 25.5,
-      "hit_rate": 0.87931,
-      "mean_brier": 0.206552
+      "n": 30,
+      "hit_credit": 26.5,
+      "hit_rate": 0.883333,
+      "mean_brier": 0.201993
     },
     "baselines": {
       "always_b": {
-        "n": 29,
-        "hit_credit": 14,
-        "hit_rate": 0.482759,
-        "mean_brier": 1.034483
+        "n": 30,
+        "hit_credit": 15,
+        "hit_rate": 0.5,
+        "mean_brier": 1
       },
       "previous_close_zone": {
-        "n": 29,
-        "hit_credit": 26,
-        "hit_rate": 0.896552,
-        "mean_brier": 0.206897
+        "n": 30,
+        "hit_credit": 27,
+        "hit_rate": 0.9,
+        "mean_brier": 0.2
       },
       "uniform": {
-        "n": 29,
-        "hit_credit": 9.666667,
+        "n": 30,
+        "hit_credit": 10,
         "hit_rate": 0.333333,
         "mean_brier": 0.666667
       }
@@ -65,10 +70,10 @@
         "mean_brier": 0.216
       },
       "rule-weights-v4": {
-        "n": 4,
-        "hit_credit": 3,
-        "hit_rate": 0.75,
-        "mean_brier": 0.1475
+        "n": 5,
+        "hit_credit": 4,
+        "hit_rate": 0.8,
+        "mean_brier": 0.13196
       }
     }
   },
@@ -2829,6 +2834,96 @@
       "date": "2026-12-04",
       "status": "missing_forecast",
       "reason": "当日未发布正式预测；不补造，不计为命中。"
+    },
+    {
+      "date": "2026-12-07",
+      "analysis_id": "HSI-20261207-structure-v1",
+      "forecast_file": "investment/chart/daily-generated/2026-12-07.json",
+      "forecast_sha256": "b887ea6ca051224edf9c9d6a19ac90f243a91ab60b4caa6a76bf12ec79cbdd00",
+      "publication_proof": {
+        "commit": "a5f199fbbb3cb202199e20757c7535c77c6ded9e",
+        "committed_at": "2026-12-07T01:14:14Z",
+        "sha256": "b887ea6ca051224edf9c9d6a19ac90f243a91ab60b4caa6a76bf12ec79cbdd00"
+      },
+      "model": "rule-weights-v4",
+      "fallback": null,
+      "probabilities": {
+        "A": 0.03,
+        "B": 0.8,
+        "C": 0.17
+      },
+      "rules": {
+        "A": {
+          "operator": "gte",
+          "value": 22949.09
+        },
+        "B": {
+          "operator": "range",
+          "lower": 21915.88,
+          "upper": 22949.09
+        },
+        "C": {
+          "operator": "lt",
+          "value": 21915.88
+        }
+      },
+      "status": "scored",
+      "close": 22351.86,
+      "actual": "B",
+      "result": {
+        "brier": 0.0698,
+        "top": [
+          "B"
+        ],
+        "top_hit_credit": 1
+      },
+      "baselines": {
+        "always_b": {
+          "brier": 0,
+          "top": [
+            "B"
+          ],
+          "top_hit_credit": 1
+        },
+        "previous_close_zone": {
+          "brier": 0,
+          "top": [
+            "B"
+          ],
+          "top_hit_credit": 1
+        },
+        "uniform": {
+          "brier": 0.666667,
+          "top": [
+            "A",
+            "B",
+            "C"
+          ],
+          "top_hit_credit": 0.3333333333333333
+        }
+      },
+      "review_status": "missing",
+      "price_observations": [
+        {
+          "id": "A",
+          "target": 23313.92,
+          "target_touched_same_session": false,
+          "close_condition_met": false
+        },
+        {
+          "id": "B",
+          "target": null,
+          "target_touched_same_session": null,
+          "close_condition_met": true
+        },
+        {
+          "id": "C",
+          "target": null,
+          "target_touched_same_session": null,
+          "close_condition_met": false
+        }
+      ],
+      "trade_result": "unverified"
     }
   ],
   "legacy": [
@@ -3071,7 +3166,7 @@
     "reason": "尚无统一核验的开平仓成交、产品乘数、费用及预测关联；不以指数涨跌或 MFE/MAE 代替净收益。"
   },
   "input_sha256": {
-    "kline_futu.json": "3635c2688de4d79686c075c6919246afa34a323d85d66b5d38b17b99edfdc8f3",
+    "kline_futu.json": "dec05a67d8d2944f15694cd75e6b647cbc646cdb261fdecc3062d652d435dfea",
     "predictions/log.json": "923f0fd07e75973b4a8d36eda7425c16469cf6db04d4070f391c6b74b3193837",
     "trades.json": "b2c3d997f111c0d815c9e2a2fea38863548a7926c11dfc4e72c91f245ba99e85"
   }

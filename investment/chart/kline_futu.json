@@ -1,7 +1,7 @@
 {
  "symbol": "HK.800000",
  "source": "futu-opend",
- "updated_at": "2026-12-07T14:00:18+08:00",
+ "updated_at": "2026-12-07T14:30:17+08:00",
  "candles": [
   {
    "date": "2026-06-01",
@@ -1054,10 +1054,10 @@
   {
    "date": "2026-12-07",
    "open": 22337.25,
-   "high": 22407.81,
+   "high": 22544.39,
    "low": 22206.53,
-   "close": 22277.33,
-   "turnover_yi": 1258.4,
+   "close": 22424.87,
+   "turnover_yi": 1479.4,
    "partial": true
   }
  ]

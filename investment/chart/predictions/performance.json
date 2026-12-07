@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "policy": "forward-scorecard-v1",
-  "generated_at": "2026-12-07T08:30:51.275Z",
+  "generated_at": "2026-12-07T09:13:47.181Z",
   "through_session": "2026-12-07",
   "market_data_updated_at": "2026-12-07T16:30:30+08:00",
   "notes": {
@@ -28,12 +28,7 @@
     ],
     "excluded": [],
     "missing_market_data": [],
-    "review_issues": [
-      {
-        "date": "2026-12-07",
-        "status": "missing"
-      }
-    ]
+    "review_issues": []
   },
   "summary": {
     "model": {
@@ -2902,7 +2897,7 @@
           "top_hit_credit": 0.3333333333333333
         }
       },
-      "review_status": "missing",
+      "review_status": "verified",
       "price_observations": [
         {
           "id": "A",

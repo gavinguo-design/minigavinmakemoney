@@ -2,43 +2,43 @@
   "$schema_note": "每日规则分析：confirmed pivots(width=2) + 既有可追溯结构目标。价格结构决定核心触发，环境只提供证据。",
   "meta": {
     "symbol": "^HSI",
-    "updatedAt": "2026-12-07T01:14:13.939Z",
-    "analysis_id": "HSI-20261207-structure-v1",
-    "latestClose": 22272.52,
-    "latestCloseDate": "2026-12-04",
+    "updatedAt": "2026-12-08T00:40:31.156Z",
+    "analysis_id": "HSI-20261208-structure-v1",
+    "latestClose": 22351.86,
+    "latestCloseDate": "2026-12-07",
     "note": "自动生成的每日价格结构分析",
     "dataSources": "futu-opend"
   },
   "publication": {
     "kind": "daily_rule_analysis",
-    "session_date": "2026-12-07",
-    "generated_at": "2026-12-07T01:14:13.939Z",
-    "information_cutoff": "2026-12-07T01:14:13.939Z",
-    "baseline_date": "2026-12-04",
-    "source_sha256": "bd2804c30ba2f6c949563b9bf730c68c290cf1a70bad375904aaf48ce919612b",
+    "session_date": "2026-12-08",
+    "generated_at": "2026-12-08T00:40:31.156Z",
+    "information_cutoff": "2026-12-08T00:40:31.156Z",
+    "baseline_date": "2026-12-07",
+    "source_sha256": "41f4f05c03a7aeba94d411bfac7192bc0f7aeba71113ca84e993807a99140354",
     "source_snapshot": {},
     "eligible_as_new_prediction": true,
     "method": "confirmed-swing-structure-v1",
     "probability_status": "rule_based_uncalibrated"
   },
-  "disclaimer": "条件式价格结构分析；权重为 rule-weights-v4（逻辑回归+盘前隔夜特征，2016–2025 逐年滚动回测优于v3，未经实盘校准）。补录不参与预测命中率、Brier或实时入场判断。",
+  "disclaimer": "条件式价格结构分析；权重为 rule-weights-v3（v4 盘前隔夜数据不可用，已回退；逻辑回归，回测保留集优于v1，样本有限）。补录不参与预测命中率、Brier或实时入场判断。",
   "forecast": {
-    "applicable_date": "2026-12-07",
-    "updatedAt": "2026-12-07T01:14:13.939Z",
-    "baseDate": "2026-12-04",
-    "basePrice": 22272.52,
+    "applicable_date": "2026-12-08",
+    "updatedAt": "2026-12-08T00:40:31.156Z",
+    "baseDate": "2026-12-07",
+    "basePrice": 22351.86,
     "bias": "neutral",
     "biasLabel": "结构分歧 / 区间",
-    "summary": "2026-12-04 收盘 22,272.52；结构分歧 / 区间；未突破最近摆动边界。最近确认摆动边界 21,915.88–22,949.09。RSI14 36.7、ATR14 394.14、MA20 23,072.2。",
+    "summary": "2026-12-07 收盘 22,351.86；结构分歧 / 区间；未突破最近摆动边界。最近确认摆动边界 21,915.88–22,949.09。RSI14 38.3、ATR14 390.12、MA20 22,967.35。",
     "horizon": "未来5个交易日，每日重新核验",
-    "horizonEndDate": "2026-12-14",
-    "horizonDesc": "未来5个交易日（按港股日历至 2026-12-14，不含发布当日）",
+    "horizonEndDate": "2026-12-15",
+    "horizonDesc": "未来5个交易日（按港股日历至 2026-12-15，不含发布当日）",
     "reasoning": [
-      "2026-12-04 收盘 22,272.52；结构分歧 / 区间；未突破最近摆动边界。最近确认摆动边界 21,915.88–22,949.09。RSI14 36.7、ATR14 394.14、MA20 23,072.2。",
+      "2026-12-07 收盘 22,351.86；结构分歧 / 区间；未突破最近摆动边界。最近确认摆动边界 21,915.88–22,949.09。RSI14 38.3、ATR14 390.12、MA20 22,967.35。",
       "A/B/C 分别覆盖 ≥上边界、两边界之间、<下边界；盘中穿越不算正式触发。",
       "夜期、IV、南向资金无截止前可信快照时不可用，不用于推断。",
-      "权重模型：v4，使用截至美股 2026-12-04 收盘的隔夜数据（Yahoo），v3/v1 作为影子同时记录。",
-      "环境证据：2026-12-04 官方成分报告上涨家数占比 24.2%、上涨权重占比 25.0%、净点数贡献 -264.07；只描述环境，不改变价格触发。"
+      "权重模型：v4 盘前隔夜数据不可用（Yahoo 恒指缺少基准日 2026-12-07），本次回退 v3，不用空值或插值。",
+      "环境证据：无符合截止时间的官方成分报告，标记不可用。"
     ],
     "targetUpper": 23313.92,
     "targetLower": null,
@@ -57,10 +57,10 @@
         "id": "A",
         "name": "A · 收复最近摆动高点",
         "direction": "long",
-        "probability": 0.03,
-        "probability_basis": "逻辑回归 v4（2014-03~2025-12 训练 n=2860；2016–2025 逐年滚动回测 Brier 0.259 vs v3重训 0.276，10/10 年胜出）；输入：v3 全部特征（前一日收于B区、区间位置 35%、ADX14 29.6、震荡结构）+ 盘前隔夜（截至美股 2026-12-04 收盘：EWH +0.27%、FXI -0.55%、KWEB -1.51%、标普 -1.48%、纳指 -2.39%、VIX +16.03%、USD/CNY -0.01%）、EWH 隐含开盘位置、距边界 ATR、前日量比；不含宽度/南向/夜期（无可靠历史）。",
+        "probability": 0.1,
+        "probability_basis": "v4 盘前隔夜数据不可用（Yahoo 恒指缺少基准日 2026-12-07），已回退 v3。逻辑回归 v3（2024-10~2025-12 训练、2026-05~10 保留集 Brier 0.344 vs v1 0.406）；输入：v1 打分、前一日收于B区、区间位置 42%、ADX14 30.2、震荡结构；不含宽度/南向（回测无增量）。",
         "probability_locked": true,
-        "probability_model": "rule-weights-v4",
+        "probability_model": "rule-weights-v3",
         "execution_status": "display_only",
         "execution_note": "仅展示·不推荐执行：按真实卡片价位做三重屏障回测（2016–2025，次日开盘入场，5 日），A 扣 0.15R 成本后 E[R] −0.23R [−0.46,+0.02]；触发后 63% 次日开盘已越过目标。",
         "probability_definition": "次日收盘落在哪个区间（T+1 收盘落区：A ≥ 上边界 / B 区间内 / C < 下边界）；不是 5 日内先到目标的概率，也不是胜率。",
@@ -70,19 +70,19 @@
           "operator": "gte",
           "value": 22949.09
         },
-        "invalidation": "收盘 < 22,223.08",
+        "invalidation": "收盘 < 22,206.53",
         "rr": {
           "entry": 22949.09,
-          "stop": 22223.08,
+          "stop": 22206.53,
           "target": 23313.92,
           "direction": "long",
           "entryHint": "条件确认之后再观察结构位回测；价格满足赔率不等于触发。",
           "cost_gate": {
             "status": "available",
             "cost_r": 0.15,
-            "rr_card": 0.5,
-            "rr_net": 0.31,
-            "required_hit": 0.765,
+            "rr_card": 0.49,
+            "rr_net": 0.3,
+            "required_hit": 0.771,
             "historical_hit": 0.617,
             "historical_n": 47,
             "historical_wilson95": [
@@ -95,12 +95,12 @@
             ],
             "passes": false,
             "source": "data/books/tb_backtest_v2.cjs TARGET_RULE=v1 (= production target rule), 2016–2025, 2456 cards, D+1 open entry, 5-session triple barrier, same-bar double touch = stop",
-            "reason": "扣 0.15R 成本后赔率 0.31 < 2"
+            "reason": "扣 0.15R 成本后赔率 0.3 < 2"
           }
         },
         "risk": {
           "structural_invalidation": {
-            "price": 22223.08,
+            "price": 22206.53,
             "confirmation": "completed_daily_close"
           },
           "disaster_stop": {
@@ -114,44 +114,44 @@
             "note": "影子模式：两种灾难止损只记录、不发布；risk.disaster_stop 仍为 not_configured，决策码与页面文案不变。待样本外验证后再选定。",
             "versions": {
               "sigma_2_5": {
-                "price": 21237.72,
+                "price": 21231.22,
                 "method": "structural_invalidation − 2.5σ",
-                "sigma_points": 394.14,
+                "sigma_points": 390.12,
                 "sigma_source": "ATR14",
-                "atr14": 394.14,
-                "ewma_sigma_points": 268.28,
+                "atr14": 390.12,
+                "ewma_sigma_points": 261.76,
                 "ewma_lambda": 0.94,
-                "basis": "多头：结构失效位 22,223.08 − 2.5σ；σ = max(ATR14 394.14, EWMA 日波动×收盘 268.28) = 394.14 点（取 ATR14）",
+                "basis": "多头：结构失效位 22,206.53 − 2.5σ；σ = max(ATR14 390.12, EWMA 日波动×收盘 261.76) = 390.12 点（取 ATR14）",
                 "position_sizing": {
-                  "units_per_10k_risk": 58433,
+                  "units_per_10k_risk": 58212,
                   "risk_unit_hkd": 10000,
                   "point_value_hkd": 0.0001,
                   "entitlement_ratio": 10000,
                   "instrument": "CBBC 牛熊证（恒指）",
-                  "entry_to_stop_points": 1711.37,
+                  "entry_to_stop_points": 1717.87,
                   "formula": "10000 ÷ |entry − stop| ÷ 每单位每点港元（牛熊证 = 1/换股比率）",
                   "futures_note": "恒指期货（大期）每点 50 港元、小型恒指（小期）每点 10 港元；改 point_value_hkd 即可换算。",
-                  "futures_contracts_per_10k_risk": 0.117,
+                  "futures_contracts_per_10k_risk": 0.116,
                   "note": "每 1 万港元风险预算可持有的牛熊证单位数（按换股比率 10000，未取整到每手、未含成本/滑点/收回价距离），不是仓位建议。"
                 }
               },
               "turtle_2n": {
-                "price": 22169.57,
+                "price": 22174.76,
                 "method": "entry − 2N",
-                "n_points": 389.76,
+                "n_points": 387.17,
                 "n_window": 20,
-                "basis": "多头：计划入场 22,949.09 − 2×N（N = ATR20 海龟平滑 = 389.76 点）",
+                "basis": "多头：计划入场 22,949.09 − 2×N（N = ATR20 海龟平滑 = 387.17 点）",
                 "structural_inside": true,
                 "position_sizing": {
-                  "units_per_10k_risk": 128284,
+                  "units_per_10k_risk": 129144,
                   "risk_unit_hkd": 10000,
                   "point_value_hkd": 0.0001,
                   "entitlement_ratio": 10000,
                   "instrument": "CBBC 牛熊证（恒指）",
-                  "entry_to_stop_points": 779.52,
+                  "entry_to_stop_points": 774.33,
                   "formula": "10000 ÷ |entry − stop| ÷ 每单位每点港元（牛熊证 = 1/换股比率）",
                   "futures_note": "恒指期货（大期）每点 50 港元、小型恒指（小期）每点 10 港元；改 point_value_hkd 即可换算。",
-                  "futures_contracts_per_10k_risk": 0.257,
+                  "futures_contracts_per_10k_risk": 0.258,
                   "note": "每 1 万港元风险预算可持有的牛熊证单位数（按换股比率 10000，未取整到每手、未含成本/滑点/收回价距离），不是仓位建议。"
                 }
               }
@@ -160,12 +160,12 @@
         },
         "target": "23,313.92（已观察到的结构位）",
         "holding_period": "每日重新核验，不承诺固定持仓天数",
-        "note": "规则生成的条件情景；权重为 rule-weights-v4 模型输出，经 2016–2025 逐年滚动回测（n=2434）验证，未经实盘校准，不是历史胜率。",
+        "note": "规则生成的条件情景；v4 盘前数据不可用，权重回退为 rule-weights-v3 模型输出（两年回测、约100天保留集验证），不是历史胜率。",
         "zone": {
           "upperBound": [
             {
               "offset": 0,
-              "price": 22272.52
+              "price": 22351.86
             },
             {
               "offset": 5,
@@ -175,7 +175,7 @@
           "lowerBound": [
             {
               "offset": 0,
-              "price": 22272.52
+              "price": 22351.86
             },
             {
               "offset": 5,
@@ -189,9 +189,9 @@
         "name": "B · 摆动区间内整理",
         "direction": "short",
         "probability": 0.8,
-        "probability_basis": "逻辑回归 v4（2014-03~2025-12 训练 n=2860；2016–2025 逐年滚动回测 Brier 0.259 vs v3重训 0.276，10/10 年胜出）；输入：v3 全部特征（前一日收于B区、区间位置 35%、ADX14 29.6、震荡结构）+ 盘前隔夜（截至美股 2026-12-04 收盘：EWH +0.27%、FXI -0.55%、KWEB -1.51%、标普 -1.48%、纳指 -2.39%、VIX +16.03%、USD/CNY -0.01%）、EWH 隐含开盘位置、距边界 ATR、前日量比；不含宽度/南向/夜期（无可靠历史）。",
+        "probability_basis": "v4 盘前隔夜数据不可用（Yahoo 恒指缺少基准日 2026-12-07），已回退 v3。逻辑回归 v3（2024-10~2025-12 训练、2026-05~10 保留集 Brier 0.344 vs v1 0.406）；输入：v1 打分、前一日收于B区、区间位置 42%、ADX14 30.2、震荡结构；不含宽度/南向（回测无增量）。",
         "probability_locked": true,
-        "probability_model": "rule-weights-v4",
+        "probability_model": "rule-weights-v3",
         "execution_status": "plan_candidate",
         "probability_definition": "次日收盘落在哪个区间（T+1 收盘落区：A ≥ 上边界 / B 区间内 / C < 下边界）；不是 5 日内先到目标的概率，也不是胜率。",
         "color": "#a78bfa",
@@ -225,44 +225,44 @@
             "note": "影子模式：两种灾难止损只记录、不发布；risk.disaster_stop 仍为 not_configured，决策码与页面文案不变。待样本外验证后再选定。",
             "versions": {
               "sigma_2_5": {
-                "price": 24299.28,
+                "price": 24289.23,
                 "method": "structural_invalidation + 2.5σ",
-                "sigma_points": 394.14,
+                "sigma_points": 390.12,
                 "sigma_source": "ATR14",
-                "atr14": 394.14,
-                "ewma_sigma_points": 268.28,
+                "atr14": 390.12,
+                "ewma_sigma_points": 261.76,
                 "ewma_lambda": 0.94,
-                "basis": "空头：结构失效位 23,313.92 + 2.5σ；σ = max(ATR14 394.14, EWMA 日波动×收盘 268.28) = 394.14 点（取 ATR14）",
+                "basis": "空头：结构失效位 23,313.92 + 2.5σ；σ = max(ATR14 390.12, EWMA 日波动×收盘 261.76) = 390.12 点（取 ATR14）",
                 "position_sizing": {
-                  "units_per_10k_risk": 74064,
+                  "units_per_10k_risk": 74619,
                   "risk_unit_hkd": 10000,
                   "point_value_hkd": 0.0001,
                   "entitlement_ratio": 10000,
                   "instrument": "CBBC 牛熊证（恒指）",
-                  "entry_to_stop_points": 1350.19,
+                  "entry_to_stop_points": 1340.14,
                   "formula": "10000 ÷ |entry − stop| ÷ 每单位每点港元（牛熊证 = 1/换股比率）",
                   "futures_note": "恒指期货（大期）每点 50 港元、小型恒指（小期）每点 10 港元；改 point_value_hkd 即可换算。",
-                  "futures_contracts_per_10k_risk": 0.148,
+                  "futures_contracts_per_10k_risk": 0.149,
                   "note": "每 1 万港元风险预算可持有的牛熊证单位数（按换股比率 10000，未取整到每手、未含成本/滑点/收回价距离），不是仓位建议。"
                 }
               },
               "turtle_2n": {
-                "price": 23728.61,
+                "price": 23723.42,
                 "method": "entry + 2N",
-                "n_points": 389.76,
+                "n_points": 387.17,
                 "n_window": 20,
-                "basis": "空头：计划入场 22,949.09 + 2×N（N = ATR20 海龟平滑 = 389.76 点）",
+                "basis": "空头：计划入场 22,949.09 + 2×N（N = ATR20 海龟平滑 = 387.17 点）",
                 "structural_inside": true,
                 "position_sizing": {
-                  "units_per_10k_risk": 128284,
+                  "units_per_10k_risk": 129144,
                   "risk_unit_hkd": 10000,
                   "point_value_hkd": 0.0001,
                   "entitlement_ratio": 10000,
                   "instrument": "CBBC 牛熊证（恒指）",
-                  "entry_to_stop_points": 779.52,
+                  "entry_to_stop_points": 774.33,
                   "formula": "10000 ÷ |entry − stop| ÷ 每单位每点港元（牛熊证 = 1/换股比率）",
                   "futures_note": "恒指期货（大期）每点 50 港元、小型恒指（小期）每点 10 港元；改 point_value_hkd 即可换算。",
-                  "futures_contracts_per_10k_risk": 0.257,
+                  "futures_contracts_per_10k_risk": 0.258,
                   "note": "每 1 万港元风险预算可持有的牛熊证单位数（按换股比率 10000，未取整到每手、未含成本/滑点/收回价距离），不是仓位建议。"
                 }
               }
@@ -271,17 +271,17 @@
         },
         "target": "缺少已观察到的目标结构，赔率不可用",
         "holding_period": "每日重新核验，不承诺固定持仓天数",
-        "note": "规则生成的条件情景；权重为 rule-weights-v4 模型输出，经 2016–2025 逐年滚动回测（n=2434）验证，未经实盘校准，不是历史胜率。",
+        "note": "规则生成的条件情景；v4 盘前数据不可用，权重回退为 rule-weights-v3 模型输出（两年回测、约100天保留集验证），不是历史胜率。",
         "zone": {}
       },
       {
         "id": "C",
         "name": "C · 跌破最近摆动低点",
         "direction": "short",
-        "probability": 0.17,
-        "probability_basis": "逻辑回归 v4（2014-03~2025-12 训练 n=2860；2016–2025 逐年滚动回测 Brier 0.259 vs v3重训 0.276，10/10 年胜出）；输入：v3 全部特征（前一日收于B区、区间位置 35%、ADX14 29.6、震荡结构）+ 盘前隔夜（截至美股 2026-12-04 收盘：EWH +0.27%、FXI -0.55%、KWEB -1.51%、标普 -1.48%、纳指 -2.39%、VIX +16.03%、USD/CNY -0.01%）、EWH 隐含开盘位置、距边界 ATR、前日量比；不含宽度/南向/夜期（无可靠历史）。",
+        "probability": 0.1,
+        "probability_basis": "v4 盘前隔夜数据不可用（Yahoo 恒指缺少基准日 2026-12-07），已回退 v3。逻辑回归 v3（2024-10~2025-12 训练、2026-05~10 保留集 Brier 0.344 vs v1 0.406）；输入：v1 打分、前一日收于B区、区间位置 42%、ADX14 30.2、震荡结构；不含宽度/南向（回测无增量）。",
         "probability_locked": true,
-        "probability_model": "rule-weights-v4",
+        "probability_model": "rule-weights-v3",
         "execution_status": "display_only",
         "execution_note": "仅展示·不推荐执行：按真实卡片价位做三重屏障回测（2016–2025，次日开盘入场，5 日），C 扣 0.15R 成本后 E[R] −0.07R [−0.33,+0.21]；卡片赔率≥2 的 C 为 −0.39R [−0.68,−0.08]。赔率≥2:1 不等于可执行。",
         "probability_definition": "次日收盘落在哪个区间（T+1 收盘落区：A ≥ 上边界 / B 区间内 / C < 下边界）；不是 5 日内先到目标的概率，也不是胜率。",
@@ -291,17 +291,17 @@
           "operator": "lt",
           "value": 21915.88
         },
-        "invalidation": "收盘 ≥ 22,590.36",
+        "invalidation": "收盘 ≥ 22,544.39",
         "rr": {
           "entry": 21915.88,
-          "stop": 22590.36,
+          "stop": 22544.39,
           "target": null,
           "direction": "short",
           "entryHint": "条件确认之后再观察结构位回测；价格满足赔率不等于触发。"
         },
         "risk": {
           "structural_invalidation": {
-            "price": 22590.36,
+            "price": 22544.39,
             "confirmation": "completed_daily_close"
           },
           "disaster_stop": {
@@ -315,44 +315,44 @@
             "note": "影子模式：两种灾难止损只记录、不发布；risk.disaster_stop 仍为 not_configured，决策码与页面文案不变。待样本外验证后再选定。",
             "versions": {
               "sigma_2_5": {
-                "price": 23575.72,
+                "price": 23519.7,
                 "method": "structural_invalidation + 2.5σ",
-                "sigma_points": 394.14,
+                "sigma_points": 390.12,
                 "sigma_source": "ATR14",
-                "atr14": 394.14,
-                "ewma_sigma_points": 268.28,
+                "atr14": 390.12,
+                "ewma_sigma_points": 261.76,
                 "ewma_lambda": 0.94,
-                "basis": "空头：结构失效位 22,590.36 + 2.5σ；σ = max(ATR14 394.14, EWMA 日波动×收盘 268.28) = 394.14 点（取 ATR14）",
+                "basis": "空头：结构失效位 22,544.39 + 2.5σ；σ = max(ATR14 390.12, EWMA 日波动×收盘 261.76) = 390.12 点（取 ATR14）",
                 "position_sizing": {
-                  "units_per_10k_risk": 60247,
+                  "units_per_10k_risk": 62351,
                   "risk_unit_hkd": 10000,
                   "point_value_hkd": 0.0001,
                   "entitlement_ratio": 10000,
                   "instrument": "CBBC 牛熊证（恒指）",
-                  "entry_to_stop_points": 1659.84,
+                  "entry_to_stop_points": 1603.82,
                   "formula": "10000 ÷ |entry − stop| ÷ 每单位每点港元（牛熊证 = 1/换股比率）",
                   "futures_note": "恒指期货（大期）每点 50 港元、小型恒指（小期）每点 10 港元；改 point_value_hkd 即可换算。",
-                  "futures_contracts_per_10k_risk": 0.12,
+                  "futures_contracts_per_10k_risk": 0.125,
                   "note": "每 1 万港元风险预算可持有的牛熊证单位数（按换股比率 10000，未取整到每手、未含成本/滑点/收回价距离），不是仓位建议。"
                 }
               },
               "turtle_2n": {
-                "price": 22695.4,
+                "price": 22690.21,
                 "method": "entry + 2N",
-                "n_points": 389.76,
+                "n_points": 387.17,
                 "n_window": 20,
-                "basis": "空头：计划入场 21,915.88 + 2×N（N = ATR20 海龟平滑 = 389.76 点）",
+                "basis": "空头：计划入场 21,915.88 + 2×N（N = ATR20 海龟平滑 = 387.17 点）",
                 "structural_inside": true,
                 "position_sizing": {
-                  "units_per_10k_risk": 128284,
+                  "units_per_10k_risk": 129144,
                   "risk_unit_hkd": 10000,
                   "point_value_hkd": 0.0001,
                   "entitlement_ratio": 10000,
                   "instrument": "CBBC 牛熊证（恒指）",
-                  "entry_to_stop_points": 779.52,
+                  "entry_to_stop_points": 774.33,
                   "formula": "10000 ÷ |entry − stop| ÷ 每单位每点港元（牛熊证 = 1/换股比率）",
                   "futures_note": "恒指期货（大期）每点 50 港元、小型恒指（小期）每点 10 港元；改 point_value_hkd 即可换算。",
-                  "futures_contracts_per_10k_risk": 0.257,
+                  "futures_contracts_per_10k_risk": 0.258,
                   "note": "每 1 万港元风险预算可持有的牛熊证单位数（按换股比率 10000，未取整到每手、未含成本/滑点/收回价距离），不是仓位建议。"
                 }
               }
@@ -361,48 +361,47 @@
         },
         "target": "缺少已观察到的目标结构，赔率不可用",
         "holding_period": "每日重新核验，不承诺固定持仓天数",
-        "note": "规则生成的条件情景；权重为 rule-weights-v4 模型输出，经 2016–2025 逐年滚动回测（n=2434）验证，未经实盘校准，不是历史胜率。",
+        "note": "规则生成的条件情景；v4 盘前数据不可用，权重回退为 rule-weights-v3 模型输出（两年回测、约100天保留集验证），不是历史胜率。",
         "zone": {}
       }
     ],
-    "weight_model": "rule-weights-v4",
+    "weight_model": "rule-weights-v3",
     "weight_model_info": {
-      "version": "rule-weights-v4",
-      "calibration": "2016–2025 逐年滚动回测（n=2434）验证，未经实盘校准；ECE 0.079 略高于 v3（概率更敢）",
-      "scored_reviews": 29,
+      "version": "rule-weights-v3",
+      "calibration": "回测保留集验证（n≈100），未经实盘校准；本次为 v4 数据缺失时的回退",
+      "scored_reviews": 30,
       "shadow": {
-        "rule-weights-v3": {
-          "A": 0.1,
-          "B": 0.75,
-          "C": 0.15
-        },
         "rule-weights-v1": {
           "A": 0.1,
-          "B": 0.4,
-          "C": 0.5
+          "B": 0.5,
+          "C": 0.4
         },
         "rw-gauss-v1": {
           "A": 0.03,
-          "B": 0.89,
-          "C": 0.08
+          "B": 0.93,
+          "C": 0.04
         }
       },
-      "fallback": null,
-      "active_model": "rule-weights-v4",
+      "fallback": {
+        "intended": "rule-weights-v4",
+        "used": "rule-weights-v3",
+        "reason": "Yahoo 恒指缺少基准日 2026-12-07"
+      },
+      "active_model": "rule-weights-v3",
       "rw_reference": {
         "version": "rw-gauss-v1",
         "probabilities": {
           "A": 0.03,
-          "B": 0.89,
-          "C": 0.08
+          "B": 0.93,
+          "C": 0.04
         },
-        "sigma60": 0.01163,
+        "sigma60": 0.011567,
         "formula": "σ=基准日前60日对数收益标准差；P(A)=1−Φ(ln(上边界/收盘)/σ)，P(C)=Φ(ln(下边界/收盘)/σ)，P(B)=其余；同生产取整",
         "walkforward": "2016–2025（n=2434，生产展示格式 0.03–0.95/0.01）：RW-高斯 Brier 0.2435；v4 0.2314，BSS +0.050 [+0.017,+0.084]（年块），9/10 年胜"
       },
       "rw_guard": {
         "window": 60,
-        "n_scored": 2628,
+        "n_scored": 2629,
         "thresholds": {
           "red_roll60": -0.03831,
           "red_consecutive": 10,
@@ -424,14 +423,14 @@
           "live_review"
         ],
         "first_date": "2016-01-04",
-        "last_date": "2026-11-23",
+        "last_date": "2026-12-07",
         "status": "green",
         "use": "v4",
-        "roll60": 0.04176,
-        "drawdown": 0.3592,
-        "cumulative_skill": 33.2104,
+        "roll60": 0.04079,
+        "drawdown": 0.4096,
+        "cumulative_skill": 33.16,
         "red_streak": 0,
-        "resume_streak": 91,
+        "resume_streak": 92,
         "yellow": null,
         "tripped_on": null,
         "reason": "60 日技能在回测正常范围内",
@@ -440,82 +439,34 @@
       "coefficients": {
         "W": [
           [
-            -0.6139376719444254,
-            0.11873436635103912,
-            0.25301962667330474,
-            0.6236261619563362,
-            -0.012847702110147652,
-            0.13345677218740212,
-            0.044498984622244345,
-            0.2055647022081744,
-            -0.06999411842632872,
-            0.1170583961155122,
-            -0.14081337619932346,
-            0.22986903927596566,
-            0.40721009885150955,
-            -0.07129192672373658,
-            -0.1875913434185659,
-            -0.12937496412857197,
-            -1.0098713571353943,
-            0.4279970793409112,
-            0.03330775060567989,
-            -0.3533996360138924,
-            0.15701158193583745,
-            -0.05211266764235363,
-            -0.8920894485095552,
-            0.3402960868299895
+            -0.19253661296058458,
+            0.5941750638821527,
+            -0.10438350643927245,
+            0.7787855614820396,
+            -0.09914014643054696,
+            0.14059888933561923,
+            -0.10273493391021578,
+            0.14840254211201062
           ],
           [
-            1.5872406784104731,
-            -0.11727121287958092,
-            -0.3476196712533749,
-            -0.12255812615910974,
-            0.07160045144065486,
-            -0.028579367155398935,
-            -0.03628733979194635,
-            -0.002358789145474023,
-            -0.08305538902689925,
-            -0.009007794528709439,
-            -0.012873247613746577,
-            -0.0727722124218749,
-            0.018567197835647593,
-            -0.03776634758681846,
-            -0.04683054774060209,
-            0.055236778965126375,
-            0.4749348108230812,
-            0.4572910123329365,
-            0.17556091992398057,
-            -0.0010617833028139106,
-            0.06272852114356758,
-            -0.008449612005537536,
-            0.4772559029573736,
-            0.39607949066897685
+            0.5752914038338515,
+            -0.5783444248880962,
+            -0.6776335407709111,
+            -0.07359596498494522,
+            0.21906705970203902,
+            0.030367659680640837,
+            -0.07879812979157624,
+            -0.05083723866537336
           ],
           [
-            -0.9733030064660531,
-            -0.0014631534714594323,
-            0.09460004458007028,
-            -0.5010680357972267,
-            -0.058752749330507115,
-            -0.10487740503200296,
-            -0.008211644830298025,
-            -0.2032059130627003,
-            0.15304950745323093,
-            -0.10805060158680131,
-            0.15368662381307055,
-            -0.15709682685409018,
-            -0.42577729668715725,
-            0.10905827431055588,
-            0.23442189115916792,
-            0.07413818516344646,
-            0.5349365463123137,
-            -0.8852880916738475,
-            -0.20886867052965946,
-            0.35446141931670566,
-            -0.2197401030794048,
-            0.0605622796478887,
-            0.41483354555218394,
-            -0.7363755774989648
+            -0.38275479087326675,
+            -0.015830638994056033,
+            0.7820170472101832,
+            -0.7051895964970972,
+            -0.1199269132714921,
+            -0.17096654901625985,
+            0.181533063701792,
+            -0.09756530344663715
           ]
         ],
         "features": [
@@ -526,91 +477,36 @@
           "adx14_norm",
           "prev_zone_A",
           "prev_zone_C",
-          "v2_regime_range",
-          "EWH_atr",
-          "GSPC_atr",
-          "IXIC_atr",
-          "FXI_atr",
-          "KWEB_atr",
-          "CNY_atr",
-          "VIX_chg",
-          "VIX_lvl",
-          "dist_up_atr",
-          "dist_lo_atr",
-          "width_atr",
-          "ret1_atr",
-          "ret5_atr",
-          "vol_ratio",
-          "imp_up_atr",
-          "imp_lo_atr"
-        ],
-        "standardize": {
-          "mean": {
-            "EWH_atr": 0.01055299525858261,
-            "GSPC_atr": 0.030891201347192823,
-            "IXIC_atr": 0.04294120085310093,
-            "FXI_atr": 0.010546469028908812,
-            "KWEB_atr": 0.010696243979585835,
-            "CNY_atr": -0.000013773632299385097,
-            "VIX_chg": -0.00013092143653058446,
-            "VIX_lvl": 2.8340547554820246,
-            "dist_up_atr": 1.1473609944711303,
-            "dist_lo_atr": 1.4625806131708519,
-            "width_atr": 2.8699038496120846,
-            "ret1_atr": 0.017899708679609872,
-            "ret5_atr": 0.09523395617255169,
-            "vol_ratio": -0.03187337372091065,
-            "imp_up_atr": 1.103958287534621,
-            "imp_lo_atr": 1.439318510681935
-          },
-          "sd": {
-            "EWH_atr": 0.7208109276551569,
-            "GSPC_atr": 0.5975788506877648,
-            "IXIC_atr": 0.7388180923827009,
-            "FXI_atr": 0.9658357686931061,
-            "KWEB_atr": 1.304763710554389,
-            "CNY_atr": 0.18537057336781262,
-            "VIX_chg": 0.08120012311967881,
-            "VIX_lvl": 0.32277456802540677,
-            "dist_up_atr": 1.8537719321093564,
-            "dist_lo_atr": 1.7927245521385344,
-            "width_atr": 1.5305482444358083,
-            "ret1_atr": 0.7413134207431544,
-            "ret5_atr": 1.697643306536774,
-            "vol_ratio": 0.28780815207837684,
-            "imp_up_atr": 2.0398734021242197,
-            "imp_lo_atr": 1.9827633148348
-          }
-        },
-        "source": "research/v4/model-v4.json (rule-weights-v4-candidate, commit 30e9c81); bounds round1 C5"
+          "v2_regime_range"
+        ]
       },
       "factors": {
-        "baseline_date": "2026-12-04",
-        "close": 22272.52,
+        "baseline_date": "2026-12-07",
+        "close": 22351.86,
         "lower": 21915.88,
         "upper": 22949.09,
-        "atr14": 394.14,
-        "position": 0.35,
+        "atr14": 390.12,
+        "position": 0.42,
         "breadth_status": "not_used",
         "logits": {
-          "A": -1.54,
+          "A": -1.16,
           "B": 0.5,
-          "C": 0.63
+          "C": 0.23
         },
         "v1": {
           "A": 0.1,
-          "B": 0.45,
-          "C": 0.45
+          "B": 0.5,
+          "C": 0.4
         },
         "prev_zone": "B",
-        "adx14": 29.6,
+        "adx14": 30.2,
         "regime": "range",
         "features": {
           "bias": 1,
-          "v1_logodds_A_vs_B": -1.5041,
-          "v1_logodds_C_vs_B": 0,
-          "position_z": -0.3096,
-          "adx14_norm": 0.48,
+          "v1_logodds_A_vs_B": -1.6094,
+          "v1_logodds_C_vs_B": -0.2231,
+          "position_z": -0.1561,
+          "adx14_norm": 0.51,
           "prev_zone_A": 0,
           "prev_zone_C": 0,
           "v2_regime_range": 1
@@ -618,85 +514,37 @@
         "breadth": null,
         "shadow_v1": {
           "A": 0.1,
-          "B": 0.4,
-          "C": 0.5
-        },
-        "shadow_v3": {
-          "A": 0.1,
-          "B": 0.75,
-          "C": 0.15
-        },
-        "overnight_us_date": "2026-12-04",
-        "v4_features": {
-          "bias": 1,
-          "v1_logodds_A_vs_B": -1.5041,
-          "v1_logodds_C_vs_B": 0,
-          "position_z": -0.3096,
-          "adx14_norm": 0.48,
-          "prev_zone_A": 0,
-          "prev_zone_C": 0,
-          "v2_regime_range": 1,
-          "EWH_atr": 0.1502,
-          "GSPC_atr": -0.8372,
-          "IXIC_atr": -1.3533,
-          "FXI_atr": -0.3084,
-          "KWEB_atr": -0.8526,
-          "CNY_atr": -0.0051,
-          "VIX_chg": 0.1603,
-          "VIX_lvl": 3.0759,
-          "dist_up_atr": 1.7166,
-          "dist_lo_atr": 0.9048,
-          "width_atr": 2.6214,
-          "ret1_atr": -0.6661,
-          "ret5_atr": -1.0613,
-          "vol_ratio": 0.0582,
-          "imp_up_atr": 1.5661,
-          "imp_lo_atr": 1.0553
+          "B": 0.5,
+          "C": 0.4
         }
       },
       "raw_probabilities": {
-        "A": 0.02,
-        "B": 0.81,
-        "C": 0.18
+        "A": 0.05,
+        "B": 0.87,
+        "C": 0.09
       }
     },
     "weight_factors": [
       {
-        "name": "logistic_v4",
+        "name": "logistic_v3",
         "raw": {
           "bias": 1,
-          "v1_logodds_A_vs_B": -1.5041,
-          "v1_logodds_C_vs_B": 0,
-          "position_z": -0.3096,
-          "adx14_norm": 0.48,
+          "v1_logodds_A_vs_B": -1.6094,
+          "v1_logodds_C_vs_B": -0.2231,
+          "position_z": -0.1561,
+          "adx14_norm": 0.51,
           "prev_zone_A": 0,
           "prev_zone_C": 0,
-          "v2_regime_range": 1,
-          "EWH_atr": 0.1502,
-          "GSPC_atr": -0.8372,
-          "IXIC_atr": -1.3533,
-          "FXI_atr": -0.3084,
-          "KWEB_atr": -0.8526,
-          "CNY_atr": -0.0051,
-          "VIX_chg": 0.1603,
-          "VIX_lvl": 3.0759,
-          "dist_up_atr": 1.7166,
-          "dist_lo_atr": 0.9048,
-          "width_atr": 2.6214,
-          "ret1_atr": -0.6661,
-          "ret5_atr": -1.0613,
-          "vol_ratio": 0.0582,
-          "imp_up_atr": 1.5661,
-          "imp_lo_atr": 1.0553
+          "v2_regime_range": 1
         },
         "contribution": null,
-        "citation": "research/v4/report.md（30e9c81）"
+        "citation": "research/optimization/report.md（c692d60）"
       }
     ],
     "card": {
       "stateEmoji": "📋",
-      "stateLabel": "2026-12-07 每日结构分析",
-      "structureLine": "2026-12-04 收盘 22,272.52；结构分歧 / 区间；未突破最近摆动边界。最近确认摆动边界 21,915.88–22,949.09。RSI14 36.7、ATR14 394.14、MA20 23,072.2。",
+      "stateLabel": "2026-12-08 每日结构分析",
+      "structureLine": "2026-12-07 收盘 22,351.86；结构分歧 / 区间；未突破最近摆动边界。最近确认摆动边界 21,915.88–22,949.09。RSI14 38.3、ATR14 390.12、MA20 22,967.35。",
       "stateTone": "neutral",
       "keyLines": [
         {
@@ -712,15 +560,15 @@
       ]
     },
     "scenario_evidence": {
-      "analysis_id": "HSI-20261207-structure-v1",
+      "analysis_id": "HSI-20261208-structure-v1",
       "last_bar": {
-        "date": "2026-12-04",
-        "open": 22461.09,
-        "high": 22590.36,
-        "low": 22223.08,
-        "close": 22272.52,
-        "turnover_yi": 2554.3,
-        "time": "2026-12-04",
+        "date": "2026-12-07",
+        "open": 22337.25,
+        "high": 22544.39,
+        "low": 22206.53,
+        "close": 22351.86,
+        "turnover_yi": 1973.1,
+        "time": "2026-12-07",
         "completed": true
       },
       "timeframe": "1d",
@@ -731,48 +579,20 @@
   "environment_evidence": {
     "volume_ratio": {
       "status": "available",
-      "value": 1.1928289234045337,
+      "value": 0.9196972098183072,
       "basis": "previous_20_completed_sessions"
     },
     "participation": {
-      "status": "available",
-      "as_of": "2026-12-04",
-      "metrics": {
-        "advances": 23,
-        "declines": 72,
-        "unchanged": 0,
-        "equal_name_breadth": 0.24210526,
-        "weighted_breadth": 0.24987496,
-        "declining_weight_share": 0.75012504,
-        "net_point_contribution": -264.07,
-        "gross_absolute_point_contribution": 340.93,
-        "contribution_direction": -0.77455783,
-        "top_five_absolute_contribution_share": 0.44249553,
-        "concentration_hhi": 0.05292102
-      },
-      "source": {
-        "name": "Hang Seng Indexes Constituent Daily Performance",
-        "kind": "official_daily_constituent_report",
-        "url": "https://www.hsi.com.hk/api/wsit-hsi-ddoc-ea-public-website-proxy/v1/content/gcs/download?resource=/public-website/webapp/contents/en/indexes/report/hsi/con_4Dec26.pdf",
-        "file": "hsi-constituents.pdf",
-        "sha256": "124a0738412a24802f3797540d54ad41bd3ca314c0e8697d74153efc7d075a37"
-      }
+      "status": "unavailable",
+      "as_of": null,
+      "metrics": null,
+      "source": null
     },
     "overnight": {
-      "status": "available",
+      "status": "unavailable",
+      "reason": "Yahoo 恒指缺少基准日 2026-12-07",
       "source": "yahoo-finance-v8-chart",
-      "fetched_at": "2026-12-07T01:14:13.939Z",
-      "us_close_date": "2026-12-04",
-      "symbols": {
-        "HSI": "^HSI",
-        "EWH": "EWH",
-        "GSPC": "^GSPC",
-        "IXIC": "^IXIC",
-        "FXI": "FXI",
-        "KWEB": "KWEB",
-        "VIX": "^VIX",
-        "CNY": "CNY=X"
-      }
+      "fetched_at": "2026-12-08T00:40:31.156Z"
     },
     "night_futures": {
       "status": "unavailable"
@@ -785,7 +605,7 @@
     }
   },
   "intraday_playbook": {
-    "updatedAt": "2026-12-07T01:14:13.939Z",
+    "updatedAt": "2026-12-08T00:40:31.156Z",
     "note": "仅用于区间定位，不是即时操作指令",
     "zones": [
       {

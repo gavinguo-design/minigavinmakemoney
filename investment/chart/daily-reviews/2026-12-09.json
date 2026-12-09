@@ -1,0 +1,55 @@
+{
+  "session_date": "2026-12-09",
+  "analysis_id": "HSI-20261209-structure-v1",
+  "kind": "price_structure_close_review",
+  "generated_at": "2026-12-09T09:14:29.253Z",
+  "bar": {
+    "date": "2026-12-09",
+    "open": 22408.6,
+    "high": 22453.09,
+    "low": 22294.89,
+    "close": 22443.29,
+    "turnover_yi": 1560.7
+  },
+  "verdicts": [
+    {
+      "id": "A",
+      "met": false
+    },
+    {
+      "id": "B",
+      "met": true
+    },
+    {
+      "id": "C",
+      "met": false
+    }
+  ],
+  "probability_status": "rule_based_uncalibrated",
+  "weight_model": "rule-weights-v3",
+  "probabilities": {
+    "A": 0.1,
+    "B": 0.8,
+    "C": 0.1
+  },
+  "model_probabilities": {
+    "rule-weights-v1": {
+      "A": 0.2,
+      "B": 0.55,
+      "C": 0.25
+    },
+    "rw-gauss-v1": {
+      "A": 0.07,
+      "B": 0.9,
+      "C": 0.03
+    },
+    "rule-weights-v3": {
+      "A": 0.1,
+      "B": 0.8,
+      "C": 0.1
+    }
+  },
+  "brier": 0.06,
+  "brier_status": "scored",
+  "brier_rule": "多类Brier Σ(p_i-o_i)^2，成立情景 o=1"
+}

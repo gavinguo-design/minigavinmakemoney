@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "policy": "forward-scorecard-v1",
-  "generated_at": "2026-12-12T01:32:27.332Z",
+  "generated_at": "2026-12-12T03:18:13.995Z",
   "through_session": "2026-12-11",
   "market_data_updated_at": "2026-12-09T16:30:17+08:00",
   "notes": {

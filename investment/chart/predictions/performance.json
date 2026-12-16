@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "policy": "forward-scorecard-v1",
-  "generated_at": "2026-12-15T07:36:10.550Z",
-  "through_session": "2026-12-14",
+  "generated_at": "2026-12-16T04:43:47.430Z",
+  "through_session": "2026-12-15",
   "market_data_updated_at": "2026-12-09T16:30:17+08:00",
   "notes": {
     "outcome": "仅核算发布当日收盘落点：A 上边界及以上，B 区间内，C 下边界以下；不代表当日涨跌方向或逐日曲线。",
@@ -12,7 +12,7 @@
   },
   "coverage": {
     "start": "2026-10-12",
-    "expected": 45,
+    "expected": 46,
     "scored": 32,
     "missing_forecasts": [
       "2026-10-16",
@@ -27,7 +27,8 @@
       "2026-12-04",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "excluded": [],
     "missing_market_data": [],
@@ -3123,6 +3124,11 @@
     },
     {
       "date": "2026-12-14",
+      "status": "missing_forecast",
+      "reason": "当日未发布正式预测；不补造，不计为命中。"
+    },
+    {
+      "date": "2026-12-15",
       "status": "missing_forecast",
       "reason": "当日未发布正式预测；不补造，不计为命中。"
     }

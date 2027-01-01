@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-09 09:02:48",
-  "basis_date": "2026-12-09",
+  "updated_at": "2027-01-01 15:40:31",
+  "basis_date": "2026-12-31",
   "source": "futu(HK.800000)",
   "today_features": {
-    "label": "前日收涨0.90%修复后 + 平开 + 缩量 + 十字星 + RSI 42",
-    "bucket": "前日收涨 + 5日震荡 + RSI 30-50",
-    "gap_pct": 0.0,
-    "prev_day_chg_pct": 0.9,
-    "day_chg_pct": 0.0,
-    "volume_ratio": 0.01,
-    "dist_ma20_pct": -0.99,
-    "rsi14": 42.3,
-    "close_pos": null,
-    "trend_5d": -0.49,
+    "label": "前日收涨1.01%修复后 + 低开0.7% + 平量 + 十字星收在高位 + RSI 54",
+    "bucket": "前日收涨 + 5日震荡 + RSI 50-70",
+    "gap_pct": -0.66,
+    "prev_day_chg_pct": 1.01,
+    "day_chg_pct": 0.22,
+    "volume_ratio": 0.72,
+    "dist_ma20_pct": 1.85,
+    "rsi14": 54.2,
+    "close_pos": 1.0,
+    "trend_5d": 0.8,
     "seq_5d": [
       {
-        "date": "2026-12-03",
-        "day_chg_pct": -0.56,
-        "volume_ratio": 0.74
+        "date": "2026-12-24",
+        "day_chg_pct": 0.46,
+        "volume_ratio": 0.52
       },
       {
-        "date": "2026-12-04",
-        "day_chg_pct": -1.17,
-        "volume_ratio": 1.11
+        "date": "2026-12-28",
+        "day_chg_pct": -1.38,
+        "volume_ratio": 0.94
       },
       {
-        "date": "2026-12-07",
-        "day_chg_pct": 0.36,
-        "volume_ratio": 0.86
+        "date": "2026-12-29",
+        "day_chg_pct": 0.5,
+        "volume_ratio": 0.89
       },
       {
-        "date": "2026-12-08",
-        "day_chg_pct": 0.9,
-        "volume_ratio": 0.87
+        "date": "2026-12-30",
+        "day_chg_pct": 1.01,
+        "volume_ratio": 1.16
       },
       {
-        "date": "2026-12-09",
-        "day_chg_pct": 0.0,
-        "volume_ratio": 0.01
+        "date": "2026-12-31",
+        "day_chg_pct": 0.22,
+        "volume_ratio": 0.72
       }
     ]
   },
-  "sample_count": 0,
+  "sample_count": 15,
   "insufficient_sample": true,
-  "effective_n": 0,
+  "effective_n": 15.0,
   "mirror_v2": {
     "version": "mirror-v2",
-    "n": 0,
-    "effective_n": 0,
-    "candidates_after_filters": 0,
+    "n": 15,
+    "effective_n": 15.0,
+    "candidates_after_filters": 385,
     "insufficient_sample": true,
-    "no_match": true,
-    "message": "无足够相似样本",
+    "no_match": false,
+    "message": "样本不足（n=15<20），仅作叙事参考",
     "params": {
       "top_n": 15,
       "min_gap": 10,
@@ -65,38 +65,195 @@
       "w_day": 0.4,
       "seq_len": 5
     },
-    "excluded_after_index_date": "2026-11-10",
+    "excluded_after_index_date": "2026-12-01",
     "status": "backtest_pending"
   },
   "data_range": "2006-2026",
   "total_bars": 4934,
-  "matches": [],
+  "matches": [
+    {
+      "date": "2014-08-12",
+      "similarity": 64.2,
+      "seq_corr": 0.77,
+      "next_1d": 0.81,
+      "next_3d": 1.08,
+      "next_5d": 1.76,
+      "max_rebound": 0.88,
+      "max_drawdown": -0.32
+    },
+    {
+      "date": "2023-07-04",
+      "similarity": 62.4,
+      "seq_corr": 0.85,
+      "next_1d": -1.57,
+      "next_3d": -5.41,
+      "next_5d": -3.89,
+      "max_rebound": -0.19,
+      "max_drawdown": -1.65
+    },
+    {
+      "date": "2012-08-20",
+      "similarity": 61.6,
+      "seq_corr": 0.8,
+      "next_1d": -0.02,
+      "next_3d": 0.14,
+      "next_5d": -1.52,
+      "max_rebound": 0.18,
+      "max_drawdown": -0.62
+    },
+    {
+      "date": "2015-02-03",
+      "similarity": 61.2,
+      "seq_corr": 0.77,
+      "next_1d": 0.51,
+      "next_3d": 0.51,
+      "next_5d": -0.11,
+      "max_rebound": 1.1,
+      "max_drawdown": 0.36
+    },
+    {
+      "date": "2020-06-18",
+      "similarity": 61.1,
+      "seq_corr": 0.72,
+      "next_1d": 0.73,
+      "next_3d": 1.81,
+      "next_5d": 0.35,
+      "max_rebound": 1.27,
+      "max_drawdown": -0.53
+    },
+    {
+      "date": "2017-01-25",
+      "similarity": 61.0,
+      "seq_corr": 0.79,
+      "next_1d": 1.41,
+      "next_3d": 1.17,
+      "next_5d": 0.35,
+      "max_rebound": 1.46,
+      "max_drawdown": 0.42
+    },
+    {
+      "date": "2016-10-05",
+      "similarity": 60.8,
+      "seq_corr": 0.9,
+      "next_1d": 0.69,
+      "next_3d": -1.0,
+      "next_5d": -3.18,
+      "max_rebound": 0.91,
+      "max_drawdown": 0.16
+    },
+    {
+      "date": "2020-12-10",
+      "similarity": 60.3,
+      "seq_corr": 0.8,
+      "next_1d": 0.36,
+      "next_3d": -0.77,
+      "next_5d": 1.01,
+      "max_rebound": 1.11,
+      "max_drawdown": 0.12
+    },
+    {
+      "date": "2019-03-28",
+      "similarity": 60.2,
+      "seq_corr": 0.98,
+      "next_1d": 0.96,
+      "next_3d": 2.95,
+      "next_5d": 4.04,
+      "max_rebound": 1.13,
+      "max_drawdown": -0.05
+    },
+    {
+      "date": "2018-05-09",
+      "similarity": 60.1,
+      "seq_corr": 0.67,
+      "next_1d": 0.89,
+      "next_3d": 3.29,
+      "next_5d": 1.88,
+      "max_rebound": 1.03,
+      "max_drawdown": 0.58
+    },
+    {
+      "date": "2016-06-21",
+      "similarity": 59.8,
+      "seq_corr": 0.98,
+      "next_1d": 0.61,
+      "next_3d": -1.98,
+      "next_5d": -2.4,
+      "max_rebound": 0.84,
+      "max_drawdown": -0.74
+    },
+    {
+      "date": "2022-02-17",
+      "similarity": 58.9,
+      "seq_corr": 0.78,
+      "next_1d": -1.88,
+      "next_3d": -5.13,
+      "next_5d": -7.63,
+      "max_rebound": -0.12,
+      "max_drawdown": -2.05
+    },
+    {
+      "date": "2019-04-29",
+      "similarity": 58.7,
+      "seq_corr": 0.29,
+      "next_1d": -0.65,
+      "next_3d": 0.63,
+      "next_5d": -1.77,
+      "max_rebound": -0.12,
+      "max_drawdown": -0.91
+    },
+    {
+      "date": "2016-07-22",
+      "similarity": 58.6,
+      "seq_corr": 0.81,
+      "next_1d": 0.13,
+      "next_3d": 1.16,
+      "next_5d": -0.33,
+      "max_rebound": 0.49,
+      "max_drawdown": -0.39
+    },
+    {
+      "date": "2013-10-04",
+      "similarity": 58.6,
+      "seq_corr": 0.97,
+      "next_1d": -0.71,
+      "next_3d": -0.45,
+      "next_5d": 0.34,
+      "max_rebound": 0.06,
+      "max_drawdown": -1.05
+    }
+  ],
   "stats": {
-    "next_1d_up_prob": null,
-    "next_1d_median": null,
-    "next_3d_median": null,
-    "next_5d_median": null,
-    "max_rebound_median": null,
-    "max_drawdown_median": null,
-    "up_count": 0,
-    "n": 0,
-    "up_ratio_text": "无足够相似样本",
-    "next_1d_up_wilson95": null,
-    "next_1d_up_uniqueness_weighted": null,
-    "unconditional_up_rate": 0.5128,
+    "next_1d_up_prob": 0.67,
+    "next_1d_median": 0.51,
+    "next_3d_median": 0.51,
+    "next_5d_median": -0.11,
+    "max_rebound_median": 0.88,
+    "max_drawdown_median": -0.39,
+    "up_count": 10,
+    "n": 15,
+    "up_ratio_text": "10/15 上涨",
+    "next_1d_up_wilson95": [
+      0.4171,
+      0.8482
+    ],
+    "next_1d_up_uniqueness_weighted": 0.6667,
+    "unconditional_up_rate": 0.5118,
     "unconditional_n": 4912,
-    "bucket_up_rate": null,
-    "bucket_n": 0,
-    "edge_vs_unconditional": null,
+    "bucket_up_rate": 0.5048,
+    "bucket_n": 628,
+    "edge_vs_unconditional": 0.1549,
     "detrended": {
-      "mu_daily_log_return": 5.4e-05,
-      "up_count": 0,
-      "n": 0,
-      "up_wilson95": null,
-      "unconditional_up_rate": 0.5104,
-      "edge_vs_unconditional": null,
+      "mu_daily_log_return": 3.6e-05,
+      "up_count": 10,
+      "n": 15,
+      "up_wilson95": [
+        0.4171,
+        0.8482
+      ],
+      "unconditional_up_rate": 0.5102,
+      "edge_vs_unconditional": 0.1565,
       "note": "次日对数收益减去样本池平均日对数收益 μ 后再判断涨跌（去趋势基准）"
     }
   },
-  "honesty_note": "匹配方法 v2：前5日逐日序列（20维）+ 当日特征（6维），权重60%/40%，5日涨跌形状相关 r≥0（固定，不放宽）；标准化只用样本日之前数据；样本间隔≥10日、排除最近20个交易日；无足够相似样本；n<20 样本不足，仅作叙事参考；未经样本外检验，不是概率信号；基于 2006-11-27~2026-12-09 共4934个交易日"
+  "honesty_note": "匹配方法 v2：前5日逐日序列（20维）+ 当日特征（6维），权重60%/40%，5日涨跌形状相关 r≥0（固定，不放宽）；标准化只用样本日之前数据；样本间隔≥10日、排除最近20个交易日；同类样本 10/15 次日上涨（Wilson95% 42%–85%），同期无条件上涨率 51%；n<20 样本不足，仅作叙事参考；未经样本外检验，不是概率信号；基于 2006-12-18~2026-12-31 共4934个交易日"
 }
